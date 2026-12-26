@@ -125,10 +125,10 @@ export default function Hero() {
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
                     ))}
-                    <span className="text-xs font-extrabold text-slate-800 ml-1">4.9/5</span>
+                    <span className="text-xs font-extrabold text-slate-800 ml-1">5.0/5</span>
                   </div>
                   <p className="text-[11.5px] text-slate-600 font-semibold tracking-tight">
-                    Trusted by <span className="text-[#fb8002] font-bold">120+</span> Brands
+                    36 Google Reviews &bull; <span className="text-[#fb8002] font-bold">120+</span> Brands
                   </p>
                 </div>
               </div>

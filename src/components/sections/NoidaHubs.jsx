@@ -1,15 +1,11 @@
 "use client";
 
 import Link from "next/link";
+import { NOIDA_LOCATIONS } from "@/data/locations";
 import {
-  Building2,
   MapPin,
-  ShieldCheck,
   CheckCircle2,
-  TrendingUp,
   ArrowRight,
-  Sparkles,
-  Layers,
 } from "lucide-react";
 import { useStrategyModal } from "@/context/StrategyModalContext";
 
@@ -18,6 +14,7 @@ export default function NoidaHubs() {
 
   const hubs = [
     {
+      slug: "noida-sector-62",
       sector: "Sector 62",
       badge: "B2B Tech & Corporate Hub",
       title: "Sector 62 B2B Lead Generation",
@@ -26,6 +23,7 @@ export default function NoidaHubs() {
       highlights: ["SaaS & Cloud Startups", "IT Consulting", "Corporate Training"],
     },
     {
+      slug: "noida-expressway",
       sector: "Noida Expressway & Sec 150",
       badge: "Real Estate & HNI Corridor",
       title: "Real Estate & Luxury Lead Generation",
@@ -34,6 +32,7 @@ export default function NoidaHubs() {
       highlights: ["Luxury 3BHK/4BHK & Villas", "Commercial Studio Inquiries", "HNI Site Visits"],
     },
     {
+      slug: "noida-sector-63",
       sector: "Sector 63",
       badge: "SMEs & Industrial Corridor",
       title: "Industrial & Manufacturing Leads",
@@ -42,6 +41,7 @@ export default function NoidaHubs() {
       highlights: ["Industrial Equipment", "Export Enquiries", "B2B Distribution"],
     },
     {
+      slug: "noida-sector-18",
       sector: "Sector 18 & Central Noida",
       badge: "Retail & Commercial Hub",
       title: "Commercial & Retail Inquiries",
@@ -50,6 +50,7 @@ export default function NoidaHubs() {
       highlights: ["Healthcare & Clinics", "Financial Services", "Retail Footfall"],
     },
     {
+      slug: "greater-noida-west",
       sector: "Greater Noida & West",
       badge: "Education & Large Projects",
       title: "Education & Housing Leads",
@@ -58,6 +59,7 @@ export default function NoidaHubs() {
       highlights: ["College Admissions", "Affordable Housing", "Township Projects"],
     },
     {
+      slug: "noida-sector-132",
       sector: "Sector 132 & 142 Corridor",
       badge: "MNC & Startup Hub",
       title: "Enterprise Sales Pipelines",
@@ -104,8 +106,9 @@ export default function NoidaHubs() {
             =================================================================== */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 max-w-6xl mx-auto">
           {hubs.map((hub, idx) => (
-            <div
+            <Link
               key={idx}
+              href={`/locations/${hub.slug}`}
               className="rounded-2xl sm:rounded-3xl bg-white border border-slate-200/80 p-5 sm:p-6 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-lg hover:border-[#fb8002]/40 transition-all duration-300 flex flex-col justify-between group"
             >
               <div>
@@ -130,10 +133,7 @@ export default function NoidaHubs() {
               </div>
 
               {/* Highlights Micro-Tags */}
-              <div className="pt-3 border-t border-slate-100 space-y-1.5">
-                <p className="text-[10.5px] font-bold uppercase tracking-wider text-slate-400">
-                  Target Inquiries:
-                </p>
+              <div className="pt-3 border-t border-slate-100 space-y-2">
                 <div className="flex flex-wrap gap-1.5">
                   {hub.highlights.map((h, i) => (
                     <span
@@ -145,9 +145,41 @@ export default function NoidaHubs() {
                     </span>
                   ))}
                 </div>
+                <span className="inline-flex items-center gap-1 text-[11.5px] font-bold text-[#fb8002]">
+                  <span>View {hub.sector} Services</span>
+                  <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
+                </span>
               </div>
-            </div>
+            </Link>
           ))}
+        </div>
+
+        {/* All Noida Local Areas Internal Link Grid (1-Click Crawl Depth) */}
+        <div className="max-w-6xl mx-auto mt-6 sm:mt-8 rounded-2xl bg-white border border-slate-200/80 p-5 sm:p-6 shadow-2xs">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <h3 className="text-sm sm:text-base font-bold text-[#0b0f19]">
+              All Noida Sectors &amp; Local Areas We Cover
+            </h3>
+            <Link
+              href="/locations"
+              className="inline-flex items-center gap-1 text-xs font-bold text-[#fb8002] hover:underline"
+            >
+              <span>Browse Full Directory</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {NOIDA_LOCATIONS.map((loc) => (
+              <Link
+                key={loc.slug}
+                href={`/locations/${loc.slug}`}
+                className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold text-slate-700 bg-slate-50 border border-slate-200/80 hover:border-[#fb8002] hover:bg-[#fff5ec] hover:text-[#fb8002] transition-colors"
+              >
+                <MapPin className="w-3 h-3 text-[#fb8002]" />
+                <span>{loc.name}</span>
+              </Link>
+            ))}
+          </div>
         </div>
 
         {/* ===================================================================

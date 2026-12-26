@@ -1,6 +1,6 @@
 "use client";
 
-import { Zap, BarChart3, Users, CheckCircle2 } from "lucide-react";
+import { Zap, BarChart3, Users, CheckCircle2, MapPin } from "lucide-react";
 import StrategyCallForm from "@/components/forms/StrategyCallForm";
 
 export default function GetStarted() {
@@ -167,6 +167,33 @@ export default function GetStarted() {
               privacyText="Your information is 100% secure and will never be shared with anyone."
             />
           </div>
+        </div>
+
+        {/* Embedded Google Map (Exact GMB Location: ITHUM TOWER, Sector 62, Noida) */}
+        <div className="mt-10 sm:mt-12 rounded-2xl sm:rounded-3xl border border-slate-200/80 bg-slate-50/70 overflow-hidden shadow-2xs">
+          <div className="px-5 py-3.5 border-b border-slate-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-white">
+            <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-[#0b0f19]">
+              <MapPin className="w-4 h-4 text-[#fb8002] shrink-0" />
+              <span>Visit Us: 8th Floor, ITHUM TOWER, B-806, Block A, Sector 62, Noida, UP 201309</span>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Brandmingo+Media+Private+Limited+ITHUM+TOWER+B-806+Sector+62+Noida"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs font-bold text-[#fb8002] hover:underline shrink-0"
+            >
+              Open in Google Maps &rarr;
+            </a>
+          </div>
+          <iframe
+            title="Brandmingo Media Private Limited - ITHUM Tower Sector 62 Noida"
+            src="https://www.google.com/maps?q=ITHUM+TOWER,+Sector+62,+Noida,+Uttar+Pradesh+201309&output=embed"
+            width="100%"
+            height="240"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            className="w-full h-[220px] sm:h-[260px] border-0"
+          />
         </div>
       </div>
     </section>

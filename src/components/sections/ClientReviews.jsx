@@ -153,22 +153,21 @@ export default function ClientReviews() {
     scrollRef.current.scrollBy({ left: scrollAmount, behavior: "smooth" });
   };
 
-  // Structured Schema.org for Google Search Rich Snippets
+  // Structured Schema.org aligned with real Google Business Profile (5.0 / 36 reviews)
   const reviewSchema = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: "Brandmingo Meta Ads Performance Marketing",
+    "@type": "ProfessionalService",
+    "@id": "https://leadsgenerationservices.in/#service",
+    name: "Brandmingo Media Private Limited",
+    url: "https://leadsgenerationservices.in",
     description:
-      "Data-driven Meta Ads and Performance Marketing Agency helping businesses across India scale profitably.",
-    brand: {
-      "@type": "Brand",
-      name: "Brandmingo",
-    },
+      "Top-rated lead generation & performance marketing agency in Noida Sector 62 (ITHUM Tower), delivering OTP-verified B2B, SaaS & real estate leads.",
     aggregateRating: {
       "@type": "AggregateRating",
-      ratingValue: "4.9",
+      ratingValue: "5.0",
       bestRating: "5",
-      ratingCount: "127",
+      ratingCount: "36",
+      reviewCount: "36",
     },
     review: reviews.map((r) => ({
       "@type": "Review",

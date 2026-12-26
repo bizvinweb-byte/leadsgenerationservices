@@ -21,7 +21,7 @@ import {
   FaFacebookF,
   FaXTwitter,
 } from "react-icons/fa6";
-import { LOCATIONS } from "@/data/locations";
+import { LOCATIONS, NOIDA_LOCATIONS } from "@/data/locations";
 
 export default function Footer() {
   const { openModal } = useStrategyModal();
@@ -44,12 +44,13 @@ export default function Footer() {
     }
   };
 
-  // Smooth scroll handler for Navbar tabs in Footer
+  // Smooth scroll handler for Navbar tabs in Footer (falls back to navigation from subpages)
   const handleNavScroll = (e, href) => {
-    e.preventDefault();
-    const id = href.replace("#", "");
+    if (href.startsWith("/locations") || href.startsWith("/services") || href.startsWith("/blog")) return;
+    const id = href.replace("/#", "").replace("#", "");
     const element = document.getElementById(id);
     if (element) {
+      e.preventDefault();
       element.scrollIntoView({ behavior: "smooth" });
     }
   };
@@ -76,29 +77,30 @@ export default function Footer() {
 
   // Exact Navbar tabs matching Navbar.jsx sequence & destinations
   const navTabs = [
-    { label: "Home", href: "#hero" },
-    { label: "Opportunity", href: "#opportunity" },
-    { label: "Case Studies", href: "#case-study" },
-    { label: "Why Us", href: "#why-sqroot" },
-    { label: "Services", href: "#services" },
-    { label: "Process", href: "#process" },
-    { label: "Contact Us", href: "#get-started" },
+    { label: "Home", href: "/#hero" },
+    { label: "Opportunity", href: "/#opportunity" },
+    { label: "Case Studies", href: "/#case-study" },
+    { label: "Why Us", href: "/#why-sqroot" },
+    { label: "Services", href: "/services" },
+    { label: "Noida Areas", href: "/locations" },
+    { label: "Guides & Blog", href: "/blog" },
+    { label: "Contact Us", href: "/#get-started" },
   ];
 
   const popularSearches = [
-    "Lead Generation Services in Noida",
-    "Lead Generation Company in Noida",
-    "Best Lead Generation Company in Noida for Real Estate",
-    "B2B Lead Generation Companies in Noida Sector 62",
-    "Digital Marketing Lead Generation Noida",
-    "Real Estate Lead Generation Noida",
-    "Performance Marketing Agency Noida",
-    "Lead Generation Services in Delhi NCR",
-    "Google Ads Lead Generation Services",
-    "Affordable Lead Generation Services",
-    "How to Get More Leads for My Business in Noida",
-    "Lead Generation Cost in India",
-    "Brandmingo Noida",
+    { label: "Lead Generation Services in Noida", href: "/locations/noida" },
+    { label: "Lead Generation Company in Noida", href: "/locations/noida" },
+    { label: "B2B Lead Generation Noida Sector 62", href: "/locations/noida-sector-62" },
+    { label: "Industrial Leads Noida Sector 63", href: "/locations/noida-sector-63" },
+    { label: "Real Estate Lead Generation Noida Expressway", href: "/locations/noida-expressway" },
+    { label: "Luxury Property Leads Sector 150", href: "/locations/noida-sector-150" },
+    { label: "Retail & Clinic Leads Sector 18", href: "/locations/noida-sector-18" },
+    { label: "Greater Noida Lead Generation", href: "/locations/greater-noida" },
+    { label: "Noida Extension Lead Generation", href: "/locations/greater-noida-west" },
+    { label: "Lead Generation Services in Delhi NCR", href: "/locations/delhi-ncr" },
+    { label: "Corporate Leads Noida Sector 142", href: "/locations/noida-sector-142" },
+    { label: "Commercial Leads Noida Sector 132", href: "/locations/noida-sector-132" },
+    { label: "All Noida Service Areas", href: "/locations" },
   ];
 
   return (
@@ -135,11 +137,18 @@ export default function Footer() {
               We design, develop, and scale high-converting performance marketing funnels, paid media campaigns, and profitable growth engines for modern brands.
             </p>
 
-            {/* Physical NAP Consistency for Local Google SEO */}
+            {/* Exact GMB Physical NAP Consistency for Local Google SEO */}
             <div className="pt-1 space-y-1 text-[11px] text-white/95">
               <div className="flex items-start gap-1.5">
                 <MapPin className="w-3.5 h-3.5 text-white shrink-0 mt-0.5" />
-                <span>Sector 62, Noida, Uttar Pradesh 201309</span>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Brandmingo+Media+Private+Limited+ITHUM+TOWER+B-806+Sector+62+Noida"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline leading-snug"
+                >
+                  8th Floor, ITHUM TOWER, B-806, Block A, Sector 62, Noida, UP 201309
+                </a>
               </div>
               <div className="flex items-center gap-1.5">
                 <Phone className="w-3.5 h-3.5 text-white shrink-0" />
@@ -397,7 +406,16 @@ export default function Footer() {
             =================================================================== */}
         <div className="py-3.5 border-t border-white/20 flex items-center justify-center text-center text-xs text-white/90">
           <div>
-            &copy; 2026 Brandmingo Media Pvt. Ltd. All rights reserved.
+            &copy; 2026{" "}
+            <a
+              href="https://brandmingo.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline font-semibold"
+            >
+              Brandmingo Media Private Limited
+            </a>
+            . All rights reserved.
           </div>
         </div>
 
@@ -411,17 +429,16 @@ export default function Footer() {
             <span>Popular Searches</span>
           </div>
 
-          {/* Keywords List */}
+          {/* Keywords List with real internal links */}
           <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-white/90 leading-relaxed text-[11px] sm:text-[11.5px]">
             {popularSearches.map((item, index) => (
-              <span key={item} className="inline-flex items-center gap-2.5">
-                <button
-                  type="button"
-                  onClick={() => openModal(`Footer Popular Search: ${item}`)}
-                  className="hover:text-white hover:underline transition-colors text-left cursor-pointer font-inherit"
+              <span key={item.label} className="inline-flex items-center gap-2.5">
+                <Link
+                  href={item.href}
+                  className="hover:text-white hover:underline transition-colors text-left"
                 >
-                  {item}
-                </button>
+                  {item.label}
+                </Link>
                 {index < popularSearches.length - 1 && (
                   <span className="text-white/40">|</span>
                 )}
@@ -431,18 +448,16 @@ export default function Footer() {
         </div>
 
         {/* ===================================================================
-            LOCATIONS SERVED SEO DIRECTORY (Dofollow Internal Links)
+            NOIDA LOCAL AREAS SEO DIRECTORY (Top Priority Internal Links)
             =================================================================== */}
         <div className="mt-2 rounded-2xl bg-white/10 backdrop-blur-xs p-3 sm:p-3.5 border border-white/15 flex flex-col lg:flex-row items-start lg:items-center gap-2 sm:gap-3.5 text-xs">
-          {/* Badge */}
           <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/15 text-white text-[11px] font-bold shrink-0">
             <MapPin className="w-3.5 h-3.5 text-white" />
-            <span>Locations Served</span>
+            <span>Noida Local Areas</span>
           </div>
 
-          {/* Location Links */}
           <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-white/90 leading-relaxed text-[11px] sm:text-[11.5px]">
-            {LOCATIONS.map((loc, index) => (
+            {NOIDA_LOCATIONS.map((loc, index) => (
               <span key={loc.slug} className="inline-flex items-center gap-2.5">
                 <Link
                   href={`/locations/${loc.slug}`}
@@ -450,7 +465,35 @@ export default function Footer() {
                 >
                   {loc.name}
                 </Link>
-                {index < LOCATIONS.length - 1 && (
+                {index < NOIDA_LOCATIONS.length - 1 && (
+                  <span className="text-white/40">|</span>
+                )}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        {/* ===================================================================
+            PAN-INDIA LOCATIONS SERVED SEO DIRECTORY (Dofollow Internal Links)
+            =================================================================== */}
+        <div className="mt-2 rounded-2xl bg-white/10 backdrop-blur-xs p-3 sm:p-3.5 border border-white/15 flex flex-col lg:flex-row items-start lg:items-center gap-2 sm:gap-3.5 text-xs">
+          {/* Badge */}
+          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/15 text-white text-[11px] font-bold shrink-0">
+            <MapPin className="w-3.5 h-3.5 text-white" />
+            <span>Pan-India Locations</span>
+          </div>
+
+          {/* Location Links */}
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-white/90 leading-relaxed text-[11px] sm:text-[11.5px]">
+            {LOCATIONS.filter((l) => l.regionGroup !== "noida").map((loc, index, arr) => (
+              <span key={loc.slug} className="inline-flex items-center gap-2.5">
+                <Link
+                  href={`/locations/${loc.slug}`}
+                  className="hover:text-white hover:underline transition-colors"
+                >
+                  {loc.name}
+                </Link>
+                {index < arr.length - 1 && (
                   <span className="text-white/40">|</span>
                 )}
               </span>

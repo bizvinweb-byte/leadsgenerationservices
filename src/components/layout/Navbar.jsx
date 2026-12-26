@@ -13,15 +13,16 @@ export default function Navbar() {
   const WHATSAPP_URL =
     "https://wa.me/919990613140?text=Hi%20Brandmingo,%20I%20would%20like%20to%20book%20a%20Free%20Strategy%20Call%20for%20my%20brand.";
 
-  // Exact landing page sequence of sections
+  // Exact landing page sequence of sections (absolute root anchors work on subpages too)
   const navLinks = [
-    { label: "Home", id: "hero", href: "#hero" },
-    { label: "Opportunity", id: "opportunity", href: "#opportunity" },
-    { label: "Case Studies", id: "case-study", href: "#case-study" },
-    { label: "Why Us", id: "why-sqroot", href: "#why-sqroot" },
-    { label: "Services", id: "services", href: "#services" },
-    { label: "Process", id: "process", href: "#process" },
-    { label: "Contact Us", id: "get-started", href: "#get-started" },
+    { label: "Home", id: "hero", href: "/#hero" },
+    { label: "Opportunity", id: "opportunity", href: "/#opportunity" },
+    { label: "Case Studies", id: "case-study", href: "/#case-study" },
+    { label: "Why Us", id: "why-sqroot", href: "/#why-sqroot" },
+    { label: "Services", id: "services", href: "/services" },
+    { label: "Noida Areas", id: "locations", href: "/locations" },
+    { label: "Guides", id: "blog", href: "/blog" },
+    { label: "Contact Us", id: "get-started", href: "/#get-started" },
   ];
 
   // Dynamic ScrollSpy + Scrolled State Listener
