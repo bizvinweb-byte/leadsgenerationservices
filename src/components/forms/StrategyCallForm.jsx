@@ -177,7 +177,7 @@ export default function StrategyCallForm({
   return (
     <div
       id={id}
-      className={`relative rounded-3xl bg-white/95 backdrop-blur-xl border border-slate-100 shadow-[0_20px_50px_-12px_rgba(15,23,42,0.08),_0_8px_24px_-6px_rgba(251,128,2,0.12)] p-5 sm:p-7 lg:p-8 pb-6 sm:pb-8 lg:pb-8 text-left transition-all ${className}`}
+      className={`relative rounded-3xl bg-white/95 backdrop-blur-xl border border-slate-100 shadow-[0_20px_50px_-12px_rgba(15,23,42,0.08),_0_8px_24px_-6px_rgba(251,128,2,0.12)] p-4 sm:p-6 lg:p-7 text-left transition-all ${className}`}
     >
       {/* Decorative Subtle Corner Accent */}
       <div className="absolute top-0 right-8 w-24 h-1 bg-gradient-to-r from-transparent via-[#fb8002]/40 to-transparent rounded-full pointer-events-none" />

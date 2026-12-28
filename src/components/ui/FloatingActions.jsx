@@ -10,7 +10,7 @@ export default function FloatingActions() {
   return (
     <div
       aria-label="Quick Contact Actions"
-      className="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end gap-2.5 sm:gap-3 pointer-events-none"
+      className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-3.5 sm:bottom-6 sm:right-6 z-40 flex flex-col items-end gap-2.5 sm:gap-3 pointer-events-none"
     >
       {/* 1. CALL BUTTON (Vibrant Brandmingo Orange - 100% visible on white backgrounds) */}
       <a

@@ -7,22 +7,18 @@ import { StrategyModalProvider } from "@/context/StrategyModalContext";
 import StrategyCallForm from "@/components/forms/StrategyCallForm";
 import {
   TrustedBrands,
-  Opportunity,
-  CaseStudy,
   RealCampaigns,
-  WhySqroot,
-  OurServices,
-  PerformanceMarketing,
-  OurProcess,
-  SearchingForUs,
   ClientReviews,
 } from "@/components/sections";
 import {
   LOCATIONS,
   NOIDA_LOCATIONS,
+  NCR_LOCATIONS,
+  METRO_LOCATIONS,
   getLocationBySlug,
   getNearbyLocations,
 } from "@/data/locations";
+import { SERVICES } from "@/data/services";
 import {
   MapPin,
   Building2,
@@ -35,6 +31,9 @@ import {
   IndianRupee,
   HelpCircle,
   ArrowRight,
+  Target,
+  Zap,
+  Phone,
 } from "lucide-react";
 
 export function generateStaticParams() {
@@ -53,8 +52,9 @@ export async function generateMetadata({ params }) {
     };
   }
 
+  // Keep titles tight (<= 60 chars) so Google never truncates in SERPs
   const title =
-    loc.metaTitle || `${loc.h1} | #1 B2B & B2C Leads Agency - Brandmingo`;
+    loc.metaTitle || `Lead Generation Services in ${loc.name} | Brandmingo`;
   const description = loc.description;
   const canonicalUrl = `https://leadsgenerationservices.in/locations/${loc.slug}`;
   const locLower = loc.name.toLowerCase();
@@ -74,18 +74,17 @@ export async function generateMetadata({ params }) {
     keywords: [
       `lead generation services in ${locLower}`,
       `leads generation services in ${locLower}`,
-      `lead generation service in ${locLower}`,
-      `best lead generation service in ${locLower}`,
-      `best lead generation services in ${locLower}`,
+      `lead generation agency in ${locLower}`,
       `lead generation company in ${locLower}`,
-      `lead generation agency ${locLower}`,
-      `b2b lead generation company ${locLower}`,
+      `best lead generation services in ${locLower}`,
+      `b2b lead generation ${locLower}`,
       `real estate lead generation ${locLower}`,
+      `lead generation services near me`,
       `meta ads agency ${locLower}`,
-      `google ads agency in ${locLower}`,
-      "lead generation services in noida",
+      `google ads agency ${locLower}`,
       "lead generation services",
       `brandmingo ${locLower}`,
+      "brandmingo.com",
     ],
     alternates: {
       canonical: canonicalUrl,
@@ -125,21 +124,26 @@ export default async function LocationPage({ params }) {
   }
 
   const nearbyLocations = getNearbyLocations(loc);
+  const isNoida = loc.regionGroup === "noida";
   const faqsToRender =
     loc.faqs && loc.faqs.length > 0
       ? loc.faqs
       : [
           {
             q: `Which is the best lead generation agency in ${loc.name}?`,
-            a: `Brandmingo is recognized as a leading performance marketing and lead generation agency in ${loc.name}, delivering OTP-verified B2B & B2C inquiries with an average 3.8x ROAS.`,
+            a: `Brandmingo Media Private Limited (brandmingo.com) delivers OTP-verified B2B & B2C lead generation services in ${loc.name}, rated 5.0/5 on Google across 36 reviews with an average 3.8x ROAS.`,
           },
           {
             q: `What industries does Brandmingo generate leads for in ${loc.name}?`,
-            a: `In ${loc.name}, Brandmingo specializes in ${loc.industries.join(", ")}.`,
+            a: `In ${loc.name}, Brandmingo specializes in ${loc.industries.join(", ")} using custom Meta Ads & Google Search funnels.`,
           },
           {
             q: `How quickly can campaigns go live for businesses in ${loc.name}?`,
-            a: `Campaigns are typically live within 3–5 business days following audience profiling, landing page optimization, ad creative production, and conversion tracking setup.`,
+            a: `Campaigns go live in 3–5 business days after audience profiling, landing page setup, ad creative design, and conversion tracking integration.`,
+          },
+          {
+            q: `How does Brandmingo prevent fake or junk leads in ${loc.name}?`,
+            a: `We use multi-step intent qualification forms, OTP phone verification, negative audience/keyword exclusions, and instant CRM/WhatsApp delivery so your team only calls genuine prospects.`,
           },
         ];
 
@@ -148,10 +152,13 @@ export default async function LocationPage({ params }) {
     "@id": `https://leadsgenerationservices.in/locations/${loc.slug}#service`,
     name: `${loc.h1} by Brandmingo`,
     url: `https://leadsgenerationservices.in/locations/${loc.slug}`,
+    sameAs: [
+      "https://brandmingo.com/",
+      "https://www.linkedin.com/company/brandmingo",
+      "https://instagram.com/brandmingo",
+    ],
     parentOrganization: {
-      "@type": "Organization",
-      name: "Brandmingo",
-      url: "https://brandmingo.com",
+      "@id": "https://brandmingo.com/#organization",
     },
     image: "https://leadsgenerationservices.in/images/logo/blacktransprint.png",
     telephone: "+91-9990613140",
@@ -159,13 +166,13 @@ export default async function LocationPage({ params }) {
     address: {
       "@type": "PostalAddress",
       streetAddress: "8th Floor, ITHUM TOWER, B-806, Block A, Sector 62",
-      addressLocality: loc.regionGroup === "noida" ? "Noida" : loc.name,
-      addressRegion: loc.state,
-      postalCode: loc.pincode || "201309",
+      addressLocality: "Noida",
+      addressRegion: "Uttar Pradesh",
+      postalCode: "201309",
       addressCountry: "IN",
     },
     areaServed: {
-      "@type": loc.type === "state" ? "AdministrativeArea" : "Place",
+      "@type": loc.type === "state" ? "AdministrativeArea" : loc.type === "city" ? "City" : "Place",
       name: loc.name,
     },
     serviceType: [
@@ -188,8 +195,17 @@ export default async function LocationPage({ params }) {
   if (loc.lat && loc.lng) {
     serviceSchema.geo = {
       "@type": "GeoCoordinates",
-      latitude: loc.lat,
-      longitude: loc.lng,
+      latitude: Number(loc.lat),
+      longitude: Number(loc.lng),
+    };
+    serviceSchema.serviceArea = {
+      "@type": "GeoCircle",
+      geoMidpoint: {
+        "@type": "GeoCoordinates",
+        latitude: Number(loc.lat),
+        longitude: Number(loc.lng),
+      },
+      geoRadius: loc.type === "area" ? 10000 : 35000,
     };
   }
 
@@ -248,9 +264,9 @@ export default async function LocationPage({ params }) {
 
         <main className="flex-1 flex flex-col w-full">
           {/* ===================================================================
-              LOCALIZED HERO SECTION (Tailored for target Noida sector/city/state)
+              LOCALIZED HERO SECTION
               =================================================================== */}
-          <section className="relative w-full overflow-hidden bg-white pt-28 sm:pt-32 lg:pt-36 pb-8 sm:pb-10 lg:pb-12">
+          <section className="relative w-full overflow-hidden bg-white pt-24 sm:pt-28 lg:pt-32 pb-10 sm:pb-12">
             <div className="absolute inset-0 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:24px_24px] opacity-40 pointer-events-none" />
             <div className="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-[420px] sm:w-[580px] lg:w-[720px] h-[420px] sm:h-[580px] lg:h-[720px] rounded-full bg-gradient-to-bl from-[#fb8002]/20 via-[#fa5500]/10 to-transparent blur-3xl pointer-events-none" />
 
@@ -277,44 +293,34 @@ export default async function LocationPage({ params }) {
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                 {/* Left Column: Localized Copy */}
                 <div className="lg:col-span-7 space-y-5 sm:space-y-6 text-left">
-                  {/* City / Sector Badge */}
                   <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#fff5ec] border border-[#ffeedd] text-xs font-bold text-[#fb8002] tracking-wider uppercase shadow-2xs">
-                    <MapPin className="w-3.5 h-3.5 text-[#fb8002]" />
+                    <MapPin className="w-3.5 h-3.5 text-[#fb8002] shrink-0" />
                     <span>
                       Serving {loc.name} &bull; {loc.state}
                       {loc.pincode ? ` (${loc.pincode})` : ""}
                     </span>
                   </div>
 
-                  {/* Main H1 Headline */}
-                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-bold text-[#0b0f19] tracking-tight leading-[1.14]">
+                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] font-bold text-[#0b0f19] tracking-tight leading-[1.14]">
                     {loc.h1} &mdash;{" "}
-                    <span className="text-[#fb8002]">
-                      <span className="relative inline-block">
-                        Verified
-                        <svg
-                          className="absolute -bottom-1.5 -left-1 w-[calc(100%+6px)] h-3 text-[#fb8002] overflow-visible pointer-events-none"
-                          viewBox="0 0 240 16"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          preserveAspectRatio="none"
-                          aria-hidden="true"
-                        >
-                          <path
-                            d="M3 11C55 4.5 140 3 237 7.5"
-                            stroke="currentColor"
-                            strokeWidth="3.5"
-                            strokeLinecap="round"
-                          />
-                        </svg>
-                      </span>{" "}
-                      Sales Leads
-                    </span>
+                    <span className="text-[#fb8002]">Verified Sales Leads</span>
                   </h1>
 
                   <p className="text-sm sm:text-base lg:text-[16.5px] text-slate-700 leading-relaxed font-normal">
                     {loc.description}
                   </p>
+
+                  {isNoida && (
+                    <div className="inline-flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-semibold text-slate-700 bg-slate-50 border border-slate-200/80 rounded-xl px-3.5 py-2">
+                      <span className="inline-flex items-center gap-1.5">
+                        <MapPin className="w-3.5 h-3.5 text-[#fb8002]" />
+                        Noida HQ: ITHUM Tower, B-806, Block A, Sector 62
+                      </span>
+                      <a href="tel:+919990613140" className="inline-flex items-center gap-1 text-[#fb8002] hover:underline">
+                        <Phone className="w-3.5 h-3.5" /> +91 99906 13140
+                      </a>
+                    </div>
+                  )}
 
                   {/* Local Business Hubs Pill Tags */}
                   <div className="space-y-2 pt-1">
@@ -338,7 +344,7 @@ export default async function LocationPage({ params }) {
                   <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 text-xs">
                     <div className="flex items-center gap-2 p-2.5 rounded-xl bg-orange-50/50 border border-orange-100">
                       <ShieldCheck className="w-4 h-4 text-[#fb8002] shrink-0" />
-                      <span className="font-semibold text-slate-800">100% Verified Leads</span>
+                      <span className="font-semibold text-slate-800">OTP Verified Leads</span>
                     </div>
                     <div className="flex items-center gap-2 p-2.5 rounded-xl bg-orange-50/50 border border-orange-100">
                       <TrendingUp className="w-4 h-4 text-[#fb8002] shrink-0" />
@@ -346,7 +352,7 @@ export default async function LocationPage({ params }) {
                     </div>
                     <div className="flex items-center gap-2 p-2.5 rounded-xl bg-orange-50/50 border border-orange-100 col-span-2 sm:col-span-1">
                       <Star className="w-4 h-4 text-amber-500 fill-amber-500 shrink-0" />
-                      <span className="font-semibold text-slate-800">5.0/5 on Google (36 Reviews)</span>
+                      <span className="font-semibold text-slate-800">5.0★ (36 Reviews)</span>
                     </div>
                   </div>
                 </div>
@@ -360,7 +366,7 @@ export default async function LocationPage({ params }) {
           </section>
 
           {/* ===================================================================
-              UNIQUE HYPER-LOCAL MARKET OVERVIEW (Prevents Thin/Duplicate Content)
+              UNIQUE HYPER-LOCAL MARKET OVERVIEW (Prevents Cannibalization)
               =================================================================== */}
           <section className="py-10 sm:py-12 bg-slate-50/70 border-y border-slate-100">
             <div className="site-container space-y-6">
@@ -374,7 +380,7 @@ export default async function LocationPage({ params }) {
                   </h2>
                   <p className="text-sm sm:text-[15px] text-slate-700 leading-relaxed">
                     {loc.localOverview ||
-                      `Businesses across ${loc.name} rely on Brandmingo to replace unpredictable referrals and low-intent cold lists with exclusive, OTP-verified Meta Ads and Google Search funnels. Our team manages creative strategy, landing page CRO, intent qualification, and CRM sync end-to-end.`}
+                      `Businesses across ${loc.name} partner with Brandmingo (brandmingo.com) to replace unpredictable referrals and stale databases with exclusive, OTP-verified Meta Ads and Google Search funnels. Our team manages creative strategy, landing page CRO, intent qualification, and instant CRM/WhatsApp delivery end-to-end.`}
                   </p>
                   <div className="pt-2">
                     <p className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
@@ -434,7 +440,7 @@ export default async function LocationPage({ params }) {
                 </div>
               </div>
 
-              {/* Nearby Noida Areas Internal Silo Links */}
+              {/* Nearby Areas Internal Silo Links */}
               {nearbyLocations.length > 0 && (
                 <div className="pt-4 border-t border-slate-200/70 flex flex-wrap items-center gap-2">
                   <span className="text-xs font-bold text-slate-500 mr-1">
@@ -455,16 +461,129 @@ export default async function LocationPage({ params }) {
             </div>
           </section>
 
-          {/* Core Sections Loaded for High Conversion */}
+          {/* ===================================================================
+              LOCALIZED 3-STAGE LEAD VERIFICATION (Unique City Heading!)
+              =================================================================== */}
+          <section className="site-section bg-white border-b border-slate-100">
+            <div className="site-container space-y-6">
+              <div className="max-w-3xl space-y-2">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#fb8002]">
+                  Zero Junk Guarantee &bull; {loc.name}
+                </span>
+                <h2 className="text-2xl sm:text-3xl font-bold text-[#0b0f19] tracking-tight">
+                  Our 3-Stage Lead Verification System for {loc.name}
+                </h2>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  Unlike shared directory resellers in {loc.name}, every campaign built by{" "}
+                  <a
+                    href="https://brandmingo.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-[#fb8002] hover:underline"
+                  >
+                    Brandmingo
+                  </a>{" "}
+                  filters out spam before your sales team picks up the phone.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                {[
+                  {
+                    icon: Target,
+                    step: "01",
+                    title: `Hyper-Local ${loc.name} Targeting`,
+                    desc: `Pin-code & radius-locked Meta and Google Search campaigns built specifically around ${loc.hubs.slice(0, 3).join(", ")}.`,
+                  },
+                  {
+                    icon: ShieldCheck,
+                    step: "02",
+                    title: "Intent Forms & OTP Validation",
+                    desc: `Multi-step qualification questions (budget, service need, timeline) paired with phone/OTP verification to eliminate bots and fake clicks.`,
+                  },
+                  {
+                    icon: Zap,
+                    step: "03",
+                    title: "Instant WhatsApp & CRM Delivery",
+                    desc: `100% exclusive inquiries land on your ${loc.name} sales rep's phone in under 60 seconds with automated follow-up tracking.`,
+                  },
+                ].map((item) => {
+                  const Icon = item.icon;
+                  return (
+                    <div
+                      key={item.step}
+                      className="rounded-2xl border border-slate-200/80 bg-slate-50/50 p-5 space-y-2.5"
+                    >
+                      <div className="flex items-center justify-between">
+                        <div className="w-10 h-10 rounded-xl bg-[#fff5ec] border border-[#ffeedd] text-[#fb8002] flex items-center justify-center">
+                          <Icon className="w-5 h-5" />
+                        </div>
+                        <span className="text-xs font-black text-[#fb8002]">{item.step}</span>
+                      </div>
+                      <h3 className="text-base font-bold text-[#0b0f19]">{item.title}</h3>
+                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{item.desc}</p>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </section>
+
+          {/* ===================================================================
+              LOCALIZED SERVICES AVAILABLE IN {loc.name}
+              =================================================================== */}
+          <section className="site-section bg-slate-50/60 border-b border-slate-100">
+            <div className="site-container space-y-6">
+              <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                <div className="space-y-1.5">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#fb8002]">
+                    Specialized Funnels
+                  </span>
+                  <h2 className="text-2xl sm:text-3xl font-bold text-[#0b0f19] tracking-tight">
+                    Lead Generation Services We Offer in {loc.name}
+                  </h2>
+                </div>
+                <Link
+                  href="/services"
+                  className="inline-flex items-center gap-1 text-xs font-bold text-[#fb8002] hover:underline shrink-0"
+                >
+                  All Services <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {SERVICES.map((svc) => (
+                  <Link
+                    key={svc.slug}
+                    href={`/services/${svc.slug}`}
+                    className="group rounded-2xl bg-white border border-slate-200/80 hover:border-[#fb8002] p-5 shadow-2xs hover:shadow-md transition-all space-y-2"
+                  >
+                    <div className="flex items-center justify-between gap-2 text-xs">
+                      <span className="font-bold text-[#fb8002] bg-[#fff5ec] px-2.5 py-0.5 rounded-full">
+                        {svc.badge}
+                      </span>
+                      <span className="text-[11px] font-bold text-emerald-700">
+                        {svc.avgRoas}
+                      </span>
+                    </div>
+                    <h3 className="text-base font-bold text-[#0b0f19] group-hover:text-[#fb8002] transition-colors">
+                      {svc.shortName} in {loc.name}
+                    </h3>
+                    <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
+                      {svc.description}
+                    </p>
+                    <span className="inline-flex items-center gap-1 text-xs font-bold text-[#fb8002] pt-1">
+                      Explore Funnel <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          {/* Shared Proof Sections (Trusted Brands, Live Dashboards, Google Reviews) */}
           <TrustedBrands />
-          <Opportunity />
-          <CaseStudy />
           <RealCampaigns />
-          <WhySqroot />
-          <OurServices />
-          <PerformanceMarketing />
-          <OurProcess />
-          <SearchingForUs />
           <ClientReviews />
 
           {/* ===================================================================
@@ -501,7 +620,7 @@ export default async function LocationPage({ params }) {
           </section>
 
           {/* ===================================================================
-              NOIDA & PAN-INDIA INTERLINKING DIRECTORY SECTION (Fast Crawl)
+              NOIDA, NCR & PAN-INDIA INTERLINKING DIRECTORY SECTION
               =================================================================== */}
           <section id="service-areas" className="site-section bg-slate-50/60 border-t border-slate-100">
             <div className="site-container space-y-8">
@@ -510,10 +629,10 @@ export default async function LocationPage({ params }) {
                   All Noida Local Areas &amp; Pan-India Network
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
-                  Explore Lead Generation Services Across Noida
+                  Explore Lead Generation Services Across Noida &amp; India
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600">
-                  Headquartered in Noida Sector 62 &bull; Hyper-local coverage across every Noida sector, Greater Noida, and Delhi NCR.
+                  Headquartered in Noida Sector 62 (ITHUM Tower) &bull; Serving Delhi NCR and major cities nationwide.
                 </p>
               </div>
 
@@ -536,12 +655,35 @@ export default async function LocationPage({ params }) {
                 ))}
               </div>
 
-              <div className="text-center">
+              <div className="flex flex-wrap justify-center gap-2">
+                {[...NCR_LOCATIONS, ...METRO_LOCATIONS.slice(0, 10)].map((item) => (
+                  <Link
+                    key={item.slug}
+                    href={`/locations/${item.slug}`}
+                    className={`px-3 py-1.5 rounded-full border text-xs font-semibold transition-colors ${
+                      item.slug === loc.slug
+                        ? "bg-[#fb8002] text-white border-[#fb8002]"
+                        : "bg-white text-slate-700 border-slate-200/80 hover:border-[#fb8002] hover:text-[#fb8002]"
+                    }`}
+                  >
+                    {item.name}
+                  </Link>
+                ))}
+              </div>
+
+              <div className="flex flex-wrap items-center justify-center gap-5 text-xs font-bold">
+                <Link
+                  href="/lead-generation-services-near-me"
+                  className="inline-flex items-center gap-1.5 text-[#fb8002] hover:underline"
+                >
+                  <span>Lead Generation Services Near Me</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
                 <Link
                   href="/locations"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#fb8002] hover:underline"
+                  className="inline-flex items-center gap-1.5 text-slate-700 hover:text-[#fb8002] hover:underline"
                 >
-                  <span>View All Noida, Delhi NCR &amp; Pan-India Locations</span>
+                  <span>View All Locations ({LOCATIONS.length})</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

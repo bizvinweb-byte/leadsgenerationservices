@@ -148,7 +148,7 @@ export default function FAQSection() {
           <button
             type="button"
             onClick={() => openModal("FAQ Section CTA")}
-            className="px-5 py-2.5 rounded-full bg-white text-[#fb8002] hover:bg-slate-50 font-bold text-xs sm:text-sm shadow-md hover:scale-105 active:scale-95 transition-all shrink-0 cursor-pointer"
+            className="w-full sm:w-auto px-5 py-2.5 rounded-full bg-white text-[#fb8002] hover:bg-slate-50 font-bold text-xs sm:text-sm shadow-md hover:scale-105 active:scale-95 transition-all shrink-0 cursor-pointer"
           >
             Ask a Question &rarr;
           </button>

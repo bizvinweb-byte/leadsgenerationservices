@@ -28,7 +28,7 @@ export default function Hero() {
     <section
       id="hero"
       aria-label="Lead Generation Agency Hero Section"
-      className="relative w-full overflow-hidden bg-white pt-28 sm:pt-32 lg:pt-36 pb-8 sm:pb-10 lg:pb-12"
+      className="relative w-full overflow-hidden bg-white pt-24 sm:pt-28 lg:pt-32 pb-8 sm:pb-10 lg:pb-12"
     >
       {/* ===================================================================
           BACKGROUND AMBIENT ORANGE GLOWS & SUBTLE ARCHITECTURAL GRID
@@ -49,13 +49,13 @@ export default function Hero() {
               =================================================================== */}
           <div className="lg:col-span-7 space-y-5 sm:space-y-6 text-left">
             {/* Tag Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#fff5ec] border border-[#ffeedd] text-xs font-bold text-[#fb8002] tracking-wider uppercase shadow-2xs">
-              <span className="w-2 h-2 rounded-full bg-[#fb8002] animate-pulse" />
+            <div className="inline-flex items-center gap-2 px-3 sm:px-3.5 py-1.5 rounded-full bg-[#fff5ec] border border-[#ffeedd] text-[10.5px] sm:text-xs font-bold text-[#fb8002] tracking-wider uppercase shadow-2xs leading-snug max-w-full">
+              <span className="w-2 h-2 rounded-full bg-[#fb8002] animate-pulse shrink-0" />
               <span>#1 Lead Generation Services in Noida &bull; Sector 62 &amp; Delhi NCR</span>
             </div>
 
             {/* Main H1 Headline with Refined 700 Font Weight & Exact Hand-Drawn Underline */}
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-bold text-[#0b0f19] tracking-tight leading-[1.12]">
+            <h1 className="text-[28px] sm:text-4xl md:text-5xl lg:text-[52px] font-bold text-[#0b0f19] tracking-tight leading-[1.12] text-balance">
               <span className="text-[#fb8002]">
                 <span className="relative inline-block">
                   Lead Generation Services
@@ -96,7 +96,16 @@ export default function Hero() {
 
             {/* Sub-Headline Paragraph 2 - Agency Positioning */}
             <p className="text-sm sm:text-base lg:text-[15.5px] text-slate-600 leading-relaxed font-normal">
-              As the leading <strong className="font-semibold text-slate-900">lead generation company in Noida</strong>, we build proprietary Meta Ads &amp; Google Ads funnels with multi-step qualification, OTP verification, and instant CRM sync to turn your ad spend into predictable sales.
+              As the dedicated lead generation division of{" "}
+              <a
+                href="https://brandmingo.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#fb8002] hover:underline"
+              >
+                Brandmingo (brandmingo.com)
+              </a>{" "}
+              in Noida Sector 62, we build proprietary Meta Ads &amp; Google Ads funnels with multi-step qualification, OTP verification, and instant CRM sync — serving businesses searching for <strong className="font-semibold text-slate-900">lead generation services near me</strong> across Delhi NCR &amp; India.
             </p>
 
             {/* Social Proof & Credibility Bar (Human, Trusted & Authoritative) */}
@@ -134,7 +143,7 @@ export default function Hero() {
               </div>
 
               {/* Verified Performance Metric Badge */}
-              <div className="hidden sm:flex items-center gap-2.5 pl-5 border-l border-slate-200 text-xs">
+              <div className="flex items-center gap-2.5 sm:pl-5 sm:border-l sm:border-slate-200 text-xs">
                 <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#fff5ec] to-[#ffeedd] border border-[#fb8002]/25 flex items-center justify-center shrink-0 shadow-sm">
                   <Award className="w-4 h-4 text-[#fb8002]" />
                 </div>

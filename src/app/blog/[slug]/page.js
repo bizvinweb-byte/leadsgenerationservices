@@ -104,7 +104,7 @@ export default async function BlogPostPage({ params }) {
                   <li>/</li>
                   <li><Link href="/blog" className="hover:text-[#fb8002]">Blog</Link></li>
                   <li>/</li>
-                  <li className="text-[#fb8002] font-semibold truncate">{post.category}</li>
+                  <li className="text-[#fb8002] font-semibold truncate max-w-full">{post.category}</li>
                 </ol>
               </nav>
 

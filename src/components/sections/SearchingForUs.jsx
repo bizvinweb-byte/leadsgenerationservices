@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { Search, ArrowRight } from "lucide-react";
 import { useStrategyModal } from "@/context/StrategyModalContext";
 
@@ -9,37 +10,42 @@ export default function SearchingForUs() {
     {
       id: "q1",
       prefix: "best ",
-      highlight: "lead generation services in Noida",
+      highlight: "leads generation services in Noida",
       suffix: "",
-      fullQuery: "best lead generation services in Noida",
+      fullQuery: "best leads generation services in Noida",
+      href: "/locations/noida",
     },
     {
       id: "q2",
       prefix: "top ",
-      highlight: "lead generation company in Noida",
-      suffix: " Sector 62",
-      fullQuery: "top lead generation company in Noida Sector 62",
+      highlight: "lead generation services in Noida Sector 62",
+      suffix: "",
+      fullQuery: "top lead generation services in Noida Sector 62",
+      href: "/locations/noida-sector-62",
     },
     {
       id: "q3",
+      prefix: "",
+      highlight: "leads generation services near by me",
+      suffix: " (verified agency)",
+      fullQuery: "leads generation services near by me",
+      href: "/lead-generation-services-near-me",
+    },
+    {
+      id: "q4",
       prefix: "verified ",
       highlight: "real estate lead generation",
       suffix: " Noida Expressway",
       fullQuery: "verified real estate lead generation Noida Expressway",
+      href: "/services/real-estate-lead-generation-noida",
     },
     {
-      id: "q4",
+      id: "q5",
       prefix: "high-intent ",
       highlight: "B2B lead generation services",
       suffix: " in Delhi NCR",
       fullQuery: "high-intent B2B lead generation services in Delhi NCR",
-    },
-    {
-      id: "q5",
-      prefix: "affordable ",
-      highlight: "lead generation agency in Noida",
-      suffix: " for startups",
-      fullQuery: "affordable lead generation agency in Noida for startups",
+      href: "/services/b2b-lead-generation-noida",
     },
     {
       id: "q6",
@@ -47,6 +53,7 @@ export default function SearchingForUs() {
       highlight: "Google & Meta ads lead generation",
       suffix: " Noida",
       fullQuery: "performance-driven Google & Meta ads lead generation Noida",
+      href: "/services/google-ads-lead-generation-noida",
     },
   ];
 
@@ -144,10 +151,11 @@ export default function SearchingForUs() {
             className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3"
           >
             {searchQueries.map((item) => (
-              <div
+              <Link
                 key={item.id}
+                href={item.href}
                 role="listitem"
-                className="relative w-full flex items-center justify-between rounded-full border border-slate-200/90 bg-white px-3.5 py-2.5 sm:px-4.5 sm:py-3 shadow-2xs select-none"
+                className="group relative w-full flex items-center justify-between rounded-full border border-slate-200/90 hover:border-[#fb8002] bg-white hover:bg-orange-50/30 px-3.5 py-2.5 sm:px-4.5 sm:py-3 shadow-2xs transition-all duration-200"
               >
                 {/* Left: Search Icon + Vertical Divider + Query Text (Full text visible, no ellipsis) */}
                 <div className="flex items-center min-w-0 pr-2">
@@ -163,22 +171,22 @@ export default function SearchingForUs() {
                     aria-hidden="true"
                   />
 
-                  {/* Query Text - No truncation so Googlebot and users see the complete high-intent search query */}
+                  {/* Query Text - Exact-match internal anchor text */}
                   <span className="text-xs sm:text-[13px] lg:text-[13.5px] text-slate-600 leading-snug">
                     {item.prefix}
-                    <strong className="font-bold text-[#0b0f19]">
+                    <strong className="font-bold text-[#0b0f19] group-hover:text-[#fb8002] transition-colors">
                       {item.highlight}
                     </strong>
                     {item.suffix}
                   </span>
                 </div>
 
-                {/* Right: Static Subtle Arrow */}
+                {/* Right: Arrow */}
                 <ArrowRight
-                  className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-slate-400 shrink-0 ml-1.5"
+                  className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-slate-400 group-hover:text-[#fb8002] group-hover:translate-x-0.5 transition-all shrink-0 ml-1.5"
                   aria-hidden="true"
                 />
-              </div>
+              </Link>
             ))}
           </div>
 
@@ -200,7 +208,7 @@ export default function SearchingForUs() {
             <button
               type="button"
               onClick={() => openModal("Searching For Us Section")}
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-full bg-gradient-to-r from-[#fa5500] to-[#fb8002] hover:from-[#e54e00] hover:to-[#ea7600] text-white text-xs sm:text-sm font-bold tracking-wider uppercase shadow-[0_4px_16px_rgba(250,85,0,0.28)] hover:shadow-[0_6px_22px_rgba(250,85,0,0.38)] active:scale-95 transition-all duration-200 shrink-0 cursor-pointer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-full bg-gradient-to-r from-[#fa5500] to-[#fb8002] hover:from-[#e54e00] hover:to-[#ea7600] text-white text-xs sm:text-sm font-bold tracking-wider uppercase shadow-[0_4px_16px_rgba(250,85,0,0.28)] hover:shadow-[0_6px_22px_rgba(250,85,0,0.38)] active:scale-95 transition-all duration-200 shrink-0 cursor-pointer"
             >
               <span>BOOK A STRATEGY CALL</span>
               <ArrowRight className="w-4 h-4 stroke-[2.5]" />

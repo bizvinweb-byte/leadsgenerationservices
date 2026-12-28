@@ -20,9 +20,9 @@ export const LOCATIONS = [
     lng: "77.3910",
     tagline: "#1 B2B & B2C Lead Generation Agency in Noida",
     h1: "Best Lead Generation Services in Noida",
-    metaTitle: "Lead Generation Services in Noida | #1 B2B & Real Estate Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida | Brandmingo Agency",
     description:
-      "Partner with Brandmingo for verified, high-intent B2B, SaaS & real estate lead generation services in Noida. Sector 62, Sector 18, Expressway & Greater Noida businesses scale 3x faster with OTP-verified Meta & Google Ads funnels.",
+      "Verified B2B, SaaS & real estate lead generation services in Noida Sector 62, 18 & Expressway. OTP-verified Meta & Google Ads funnels. Book a free call!",
     localOverview:
       "Noida has rapidly become North India's powerhouse for IT/ITES, real estate, D2C brands, and higher education. From Grade-A corporate parks in Sector 62 and Sector 142 to luxury housing launches along the Noida-Greater Noida Expressway, businesses face intense ad competition and rising CPLs. Brandmingo replaces generic ad boosts with hyper-local, intent-filtered acquisition funnels engineered specifically for Noida buyers.",
     landmarks: ["Stellar IT Park", "DLF Mall of India", "Advant Navis Business Park", "Logix Cyber Park", "Okhla Bird Sanctuary"],
@@ -62,9 +62,9 @@ export const LOCATIONS = [
     lng: "77.3649",
     tagline: "B2B, IT & Corporate Lead Generation in Noida Sector 62",
     h1: "Lead Generation Services in Noida Sector 62",
-    metaTitle: "Lead Generation Services in Noida Sector 62 | B2B & IT Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 62 | Brandmingo HQ",
     description:
-      "Scale your IT company, SaaS startup, or coaching institute in Noida Sector 62 with Brandmingo's verified B2B & student lead generation services. Serving Stellar IT Park, Logix Cyber Park & Candor TechSpace.",
+      "Top IT, SaaS & B2B lead generation services in Noida Sector 62 (ITHUM Tower HQ). OTP-verified decision-maker leads. 5.0★ rated. Book a free audit!",
     localOverview:
       "Noida Sector 62 is the nerve center of IT, software services, corporate training, and premier management/engineering institutions in Delhi NCR. Companies inside Stellar IT Park, Logix Cyber Park, and Candor TechSpace require decision-maker B2B pipelines and high-intent student admission inquiries—not low-quality broad clicks. Our Sector 62 team deploys LinkedIn, Google Search, and Meta lead funnels built for shorter sales cycles.",
     landmarks: ["ITHUM Tower (B-806, Block A)", "Galaxy Business Park", "Stellar IT Park", "Logix Cyber Park", "Candor TechSpace"],
@@ -96,9 +96,9 @@ export const LOCATIONS = [
     lng: "77.3812",
     tagline: "Industrial, Manufacturing & MSME Lead Generation in Sector 63",
     h1: "Lead Generation Services in Noida Sector 63",
-    metaTitle: "Lead Generation Services in Noida Sector 63 | B2B & SME Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 63 | Brandmingo",
     description:
-      "Get verified B2B dealer, distributor, and industrial buyer leads in Noida Sector 63. Brandmingo helps manufacturing units, exporters & MSMEs generate high-ROI inquiries via Google & Meta Ads.",
+      "Get exclusive B2B dealer, distributor & industrial buyer leads in Noida Sector 63. OTP-verified Google & Meta Ads for MSMEs & exporters. Free call!",
     localOverview:
       "Sector 63 is one of Noida's busiest industrial, electronics, and MSME corridors, housing thousands of manufacturers, machinery suppliers, IT agencies, and e-commerce fulfillment brands. Many businesses here rely solely on IndiaMART or referrals. Brandmingo builds direct, exclusive Google Search & Meta catalog funnels so Sector 63 companies own their customer pipeline without bidding wars.",
     landmarks: ["H Block Industrial Area", "Electronic City Hub", "Chhijarsi Crossing", "D Block Corporate Zone"],
@@ -130,9 +130,9 @@ export const LOCATIONS = [
     lng: "77.3261",
     tagline: "Commercial, Retail & Clinic Lead Generation in Sector 18 Noida",
     h1: "Lead Generation Services in Noida Sector 18",
-    metaTitle: "Lead Generation Services in Noida Sector 18 | Retail & Local Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 18 | Brandmingo",
     description:
-      "Drive high-intent walk-ins, patient appointments & commercial property leads in Noida Sector 18. Trusted by clinics, salons, jewelry brands & businesses near DLF Mall of India & Atta Market.",
+      "Drive verified walk-ins, clinic bookings & retail leads in Noida Sector 18 near DLF Mall of India & Atta Market. High-ROI Meta & Google Ads. Free call!",
     localOverview:
       "Sector 18 is the commercial heartbeat of Central Noida—home to DLF Mall of India, GIP, Atta Market, flagship showrooms, dental/aesthetic clinics, and financial brokerages. Here, hyper-local radius targeting (3–8 km) combined with instant WhatsApp and click-to-call funnels drives measurable footfall and booked appointments every single day.",
     landmarks: ["DLF Mall of India", "The Great India Place (GIP)", "Atta Market", "Wave Mall Noida", "Radisson Blu MBD"],
@@ -164,9 +164,9 @@ export const LOCATIONS = [
     lng: "77.3174",
     tagline: "Corporate, Media & Commercial Lead Generation in Sector 16A",
     h1: "Lead Generation Services in Noida Sector 16 & Film City",
-    metaTitle: "Lead Generation Services in Noida Sector 16 & Film City - Brandmingo",
+    metaTitle: "Lead Generation Noida Sector 16 & Film City | Brandmingo",
     description:
-      "Verified B2B, media, corporate & automobile lead generation services in Noida Sector 16 and Sector 16A (Film City). Capture high-intent buyers right across from DND Flyway.",
+      "Verified B2B, media, corporate & auto lead generation in Noida Sector 16 & 16A (Film City) near DND Flyway. High-ROI Google & Meta Ads. Free call!",
     localOverview:
       "Strategically located next to the DND Flyway connecting South Delhi to Noida, Sector 16 and Sector 16A (Film City) house national media houses, production studios, automobile showrooms, and Grade-A corporate offices like World Trade Tower and Express Trade Tower. Brandmingo helps enterprises here capture high-value B2B contracts and South-Delhi/Noida consumer inquiries.",
     landmarks: ["Film City (Sector 16A)", "World Trade Tower", "DND Flyway Toll Plaza", "Berger Tower", "Marwah Studios"],
@@ -194,7 +194,7 @@ export const LOCATIONS = [
     lng: "77.3119",
     tagline: "High-Intent Local & SME Lead Generation in Noida Sector 15",
     h1: "Lead Generation Services in Noida Sector 15",
-    metaTitle: "Lead Generation Services in Noida Sector 15 | Local & B2B Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 15 | Brandmingo",
     description:
       "Affordable, high-converting lead generation services in Noida Sector 15 for coaching institutes, clinics, local service brands & B2B offices near Sector 15 Metro.",
     localOverview:
@@ -224,7 +224,7 @@ export const LOCATIONS = [
     lng: "77.3168",
     tagline: "SME, Agency & B2B Services Lead Generation in Sector 2 & 3",
     h1: "Lead Generation Services in Noida Sector 2 & Sector 3",
-    metaTitle: "Lead Generation Services in Noida Sector 2 & 3 | B2B Leads - Brandmingo",
+    metaTitle: "Lead Generation Noida Sector 2 & 3 | Brandmingo",
     description:
       "Generate verified B2B, coworking, SaaS & consulting leads for companies in Noida Sector 2 and Sector 3. Precision Google & Meta Ads funnels by Brandmingo.",
     localOverview:
@@ -254,9 +254,9 @@ export const LOCATIONS = [
     lng: "77.3396",
     tagline: "Luxury Real Estate, Healthcare & Education Leads in Sector 44",
     h1: "Lead Generation Services in Noida Sector 44",
-    metaTitle: "Lead Generation Services in Noida Sector 44 | Luxury & Real Estate Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 44 | Brandmingo",
     description:
-      "High-net-worth buyer & luxury service lead generation in Noida Sector 44. Trusted by real estate brokers, international schools & premium clinics near Botanical Garden.",
+      "HNI buyer & luxury real estate lead generation in Noida Sector 44 near Botanical Garden. Verified leads for brokers, schools & clinics. Free call!",
     localOverview:
       "Sector 44 is one of Central Noida's most affluent residential and commercial neighborhoods, known for luxury villas, independent kothis, premium clinics, and renowned schools. High-ticket businesses here need refined targeting that filters for genuine purchasing power—not mass-market bargain hunters.",
     landmarks: ["Amity International School", "Botanical Garden Interchange", "Sector 44 Luxury Market", "Pearl Gateway Towers"],
@@ -284,9 +284,9 @@ export const LOCATIONS = [
     lng: "77.3627",
     tagline: "Clinics, Schools & Local Business Lead Generation in Sector 50",
     h1: "Lead Generation Services in Noida Sector 50",
-    metaTitle: "Lead Generation Services in Noida Sector 50 | Local & Healthcare Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 50 | Brandmingo",
     description:
-      "Scale bookings and verified inquiries in Noida Sector 50. Brandmingo powers clinics, fitness studios, salons, preschools & real estate consultants across Central Noida.",
+      "Verified clinic, preschool, fitness & real estate lead generation in Noida Sector 50. High-ROI Meta & Google Ads across Central Noida. Free call!",
     localOverview:
       "Sector 50 is a thriving, upper-middle-class residential hub with a bustling high-street market, top hospitals, preschools, fitness centers, and specialty clinics. Businesses serving Sector 50 and neighboring Sectors 49, 51, and 52 see exceptional ROI from hyper-local Instagram, Facebook, and Google Search lead funnels.",
     landmarks: ["Sector 50 Central Market", "Meghdootam Park", "Neo Hospital", "Sector 50 Metro Link"],
@@ -314,9 +314,9 @@ export const LOCATIONS = [
     lng: "77.3812",
     tagline: "Real Estate, Home Interior & Family Services Leads in Sector 75–78",
     h1: "Lead Generation Services in Noida Sector 75, 76 & 78",
-    metaTitle: "Lead Generation Services in Noida Sector 75, 76 & 78 - Brandmingo",
+    metaTitle: "Lead Generation Noida Sector 75–78 | Brandmingo Agency",
     description:
-      "Verified leads for real estate brokers, interior designers, clinics & commercial brands across Noida Sectors 74, 75, 76, 77 & 78. Powered by Brandmingo's high-ROI ad funnels.",
+      "Verified real estate, home interior & clinic leads across Noida Sectors 74–78 & Spectrum Metro Mall. OTP-filtered Meta & Google Ads. Book a free call!",
     localOverview:
       "Sectors 74–78 form Noida's fastest-growing high-rise residential cluster with tens of thousands of affluent families moving into gated societies around Spectrum Metro Mall. This creates booming demand for home interiors, modular kitchens, resale real estate, clinics, coaching, and retail services.",
     landmarks: ["Spectrum Metro Mall", "Sector 75 Golf City Hub", "Central Noida High-Rise Belt"],
@@ -344,9 +344,9 @@ export const LOCATIONS = [
     lng: "77.3635",
     tagline: "High-Street Retail, Dining & Luxury Lead Generation in Sector 104",
     h1: "Lead Generation Services in Noida Sector 104",
-    metaTitle: "Lead Generation Services in Noida Sector 104 | Retail & Luxury Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 104 | Brandmingo",
     description:
-      "Boost bookings, table reservations & real estate inquiries in Noida Sector 104 (Hajipur). Precision Meta & Google Ads campaigns near Starling Edge & Pathways Corridor.",
+      "Boost bookings, clinic appointments & property inquiries in Noida Sector 104 (Hajipur). Verified Meta & Google Ads near Starling Edge. Free call!",
     localOverview:
       "Sector 104 (Hajipur) has emerged as Noida's trendiest high-street destination, home to boutique cafes, fine-dining restaurants, aesthetic dermatology clinics, luxury studios, and commercial plazas. Brandmingo helps Sector 104 brands stand out in a crowded feed and turn local scrolls into confirmed bookings and sales.",
     landmarks: ["Starling Edge Mall", "Hajipur Commercial Street", "Pathways School Link"],
@@ -374,7 +374,7 @@ export const LOCATIONS = [
     lng: "77.3330",
     tagline: "Education, Corporate & Expressway Start Lead Generation in Sector 125",
     h1: "Lead Generation Services in Noida Sector 125",
-    metaTitle: "Lead Generation Services in Noida Sector 125 | Education & B2B Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 125 | Brandmingo",
     description:
       "Verified student admission, hostel/PG, corporate & B2B lead generation services in Noida Sector 125 near Amity University & Tapasya Corp Heights.",
     localOverview:
@@ -404,7 +404,7 @@ export const LOCATIONS = [
     lng: "77.3627",
     tagline: "Luxury Real Estate & HNI Lead Generation in Noida Sector 128",
     h1: "Lead Generation Services in Noida Sector 128",
-    metaTitle: "Lead Generation Services in Noida Sector 128 | Luxury Property Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 128 | Brandmingo",
     description:
       "Capture verified HNI homebuyers, golf-course villa investors & luxury clinic patients in Noida Sector 128 (Jaypee Wish Town & Max Hospital Corridor).",
     localOverview:
@@ -434,7 +434,7 @@ export const LOCATIONS = [
     lng: "77.3746",
     tagline: "Enterprise IT, Commercial & B2B Leads in Noida Sector 132",
     h1: "Lead Generation Services in Noida Sector 132",
-    metaTitle: "Lead Generation Services in Noida Sector 132 | B2B & Commercial Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 132 | Brandmingo",
     description:
       "Generate verified B2B enterprise, SaaS & commercial real estate leads in Noida Sector 132. Serving Express Trade Towers, Adobe Corridor & Expressway offices.",
     localOverview:
@@ -464,9 +464,9 @@ export const LOCATIONS = [
     lng: "77.4090",
     tagline: "MNC, Tech Park & Commercial Lead Generation in Sector 142",
     h1: "Lead Generation Services in Noida Sector 142",
-    metaTitle: "Lead Generation Services in Noida Sector 142 | IT & B2B Leads - Brandmingo",
+    metaTitle: "Lead Generation Services in Noida Sector 142 | Brandmingo",
     description:
-      "High-intent B2B, SaaS & commercial real estate lead generation services in Noida Sector 142. Built for businesses in Advant Navis Business Park & surrounding tech parks.",
+      "High-intent B2B, SaaS & commercial leasing leads in Noida Sector 142 (Advant Navis & tech parks). OTP-verified Google & Meta Ads. Book a free call!",
     localOverview:
       "Anchored by Advant Navis Business Park and seamless Aqua Line connectivity, Sector 142 hosts global MNCs, fast-scaling SaaS startups, cloud consultancies, and luxury commercial towers. Brandmingo builds predictable inbound pipelines via Google Search, LinkedIn ABM, and retargeting funnels engineered for high ticket sizes.",
     landmarks: ["Advant Navis Business Park", "KPMG / Global Tech Campuses", "Noida Expressway Sec 142 Interchange"],
@@ -494,7 +494,7 @@ export const LOCATIONS = [
     lng: "77.4685",
     tagline: "#1 Luxury Real Estate Lead Generation in Noida Sector 150",
     h1: "Lead Generation Services in Noida Sector 150",
-    metaTitle: "Real Estate Lead Generation Services in Noida Sector 150 - Brandmingo",
+    metaTitle: "Real Estate Leads in Noida Sector 150 | Brandmingo",
     description:
       "Generate OTP-verified HNI property buyers & site-visit inquiries for luxury 3BHK/4BHK projects in Noida Sector 150 (Sports City & Expressway Greens).",
     localOverview:
@@ -524,9 +524,9 @@ export const LOCATIONS = [
     lng: "77.4050",
     tagline: "Real Estate & Corporate Lead Generation on Noida Expressway",
     h1: "Lead Generation Services on Noida Expressway",
-    metaTitle: "Lead Generation Services on Noida Expressway | Real Estate & B2B - Brandmingo",
+    metaTitle: "Lead Generation Noida Expressway | Real Estate & B2B",
     description:
-      "Top lead generation agency along the Noida-Greater Noida Expressway. Verified site-visit inquiries for builders, channel partners & B2B IT firms from Sector 125 to Sector 150.",
+      "OTP-verified property buyer & B2B leads along Noida Expressway (Sectors 125–150). Trusted by builders & RERA partners. 3.8x avg ROAS. Free call!",
     localOverview:
       "The 24-km Noida-Greater Noida Expressway is North India's premier corridor for commercial towers, IT parks, and ultra-luxury residential launches—stretching from Sector 125 through Sectors 128, 132, 137, 142, 144, and 150. Brandmingo engineers high-intent real estate and enterprise funnels built exclusively for this high-ticket belt.",
     landmarks: ["Advant Navis", "Express Trade Towers", "Jaypee Wish Town", "Sector 137 Hub", "Sector 150 Sports City"],
@@ -554,7 +554,7 @@ export const LOCATIONS = [
     lng: "77.3560",
     tagline: "Commercial, Retail & Clinic Leads in Noida City Centre",
     h1: "Lead Generation Services in Noida City Centre",
-    metaTitle: "Lead Generation Services in Noida City Centre (Sector 32) - Brandmingo",
+    metaTitle: "Lead Generation Noida City Centre (Sec 32) | Brandmingo",
     description:
       "Capture verified retail, clinic, education & corporate inquiries around Noida City Centre (Sector 32) & Logix City Centre Mall with Brandmingo.",
     localOverview:
@@ -584,7 +584,7 @@ export const LOCATIONS = [
     lng: "77.5040",
     tagline: "Education, Real Estate & Industrial Leads in Greater Noida",
     h1: "Best Lead Generation Services in Greater Noida",
-    metaTitle: "Lead Generation Services in Greater Noida | Real Estate & Education - Brandmingo",
+    metaTitle: "Lead Generation Services Greater Noida | Brandmingo",
     description:
       "Scale admissions, property site visits & industrial B2B orders in Greater Noida. Serving Knowledge Park, Pari Chowk, Alpha/Beta/Gamma Sectors & Yamuna Expressway.",
     localOverview:
@@ -618,7 +618,7 @@ export const LOCATIONS = [
     lng: "77.4410",
     tagline: "Real Estate, Interior & Local Leads in Noida Extension",
     h1: "Lead Generation Services in Greater Noida West (Noida Extension)",
-    metaTitle: "Lead Generation Services in Greater Noida West (Noida Extension) - Brandmingo",
+    metaTitle: "Lead Generation Greater Noida West | Brandmingo Agency",
     description:
       "Verified homebuyer, interior design, school & retail lead generation in Greater Noida West / Noida Extension. Serving Gaur City, Techzone 4 & Sector 1–16B.",
     localOverview:
@@ -636,10 +636,284 @@ export const LOCATIONS = [
       },
     ],
   },
+  {
+    slug: "noida-sector-58",
+    name: "Noida Sector 58",
+    state: "Uttar Pradesh",
+    type: "area",
+    regionGroup: "noida",
+    isPrimary: false,
+    pincode: "201301",
+    lat: "28.6062",
+    lng: "77.3596",
+    tagline: "IT, Media & Industrial Lead Generation in Noida Sector 58",
+    h1: "Lead Generation Services in Noida Sector 58",
+    metaTitle: "Lead Generation Services in Noida Sector 58 | Brandmingo",
+    description:
+      "Get verified B2B, industrial & IT lead generation services in Noida Sector 58. Direct access to our Sector 62 HQ team at ITHUM Tower.",
+    localOverview:
+      "Adjacent to Sector 62 and NH-24, Noida Sector 58 blends established manufacturing plants, media houses, and fast-growing IT/digital offices. Brandmingo builds exclusive Google Search & Meta B2B funnels that help Sector 58 companies replace shared directory inquiries with verified buyers.",
+    landmarks: ["Sector 58 Industrial Area", "Bishanpura Belt", "NH-24 Link Road"],
+    metroStations: ["Noida Sector 59 Metro (Blue Line)", "Noida Sector 62 Metro"],
+    hubs: ["Sector 58 A–C Blocks", "NH-24 Industrial Belt", "Media & IT Offices"],
+    industries: ["IT & Software", "Industrial Suppliers", "Media & Printing", "B2B Services"],
+    costRange: "₹180–₹480 (B2B & Industrial)",
+    nearbySlugs: ["noida-sector-62", "noida-sector-63", "noida-sector-65", "noida-sector-50", "noida"],
+    faqs: [
+      {
+        q: "How close is Brandmingo's office to Noida Sector 58?",
+        a: "Our headquarters at ITHUM Tower, Block A, Sector 62 is just 5–10 minutes from Noida Sector 58, making in-person strategy sessions effortless.",
+      },
+    ],
+  },
+  {
+    slug: "noida-sector-65",
+    name: "Noida Sector 65",
+    state: "Uttar Pradesh",
+    type: "area",
+    regionGroup: "noida",
+    isPrimary: false,
+    pincode: "201301",
+    lat: "28.6137",
+    lng: "77.3863",
+    tagline: "Manufacturing, Export & B2B Leads in Noida Sector 65",
+    h1: "Lead Generation Services in Noida Sector 65",
+    metaTitle: "Lead Generation Services in Noida Sector 65 | Brandmingo",
+    description:
+      "Verified dealer, distributor, B2B & corporate lead generation services in Noida Sector 65. High-ROI Google & Meta Ads managed from our Sector 62 HQ.",
+    localOverview:
+      "Sector 65 is a thriving business, electronics, and packaging corridor bordering Sector 63 and NH-24. Manufacturers, exporters, and service providers here rely on Brandmingo to generate exclusive domestic and export inquiries directly into WhatsApp and CRM.",
+    landmarks: ["Sector 65 Industrial Belt", "Fortis Crossing Link", "NH-24 Corridor"],
+    metroStations: ["Noida Electronic City Metro", "Noida Sector 59 Metro"],
+    hubs: ["Sector 65 Blocks A–E", "SME Manufacturing Belt", "Electronics & Packaging Hub"],
+    industries: ["Manufacturing", "Packaging & Exports", "IT Services", "B2B Trading"],
+    costRange: "₹160–₹450 (B2B & Industrial Inquiries)",
+    nearbySlugs: ["noida-sector-63", "noida-sector-62", "noida-sector-58", "ghaziabad", "noida"],
+    faqs: [
+      {
+        q: "Can Sector 65 manufacturers get exclusive B2B distributor leads?",
+        a: "Yes. We build high-intent Google Search and catalog Meta Ads campaigns targeting verified wholesalers, dealers, and bulk buyers across India.",
+      },
+    ],
+  },
+  {
+    slug: "noida-sector-135",
+    name: "Noida Sector 135",
+    state: "Uttar Pradesh",
+    type: "area",
+    regionGroup: "noida",
+    isPrimary: false,
+    pincode: "201304",
+    lat: "28.4986",
+    lng: "77.3976",
+    tagline: "IT Park, SaaS & Enterprise Lead Generation in Sector 135",
+    h1: "Lead Generation Services in Noida Sector 135",
+    metaTitle: "Lead Generation Services in Noida Sector 135 | Brandmingo",
+    description:
+      "Scale SaaS demos, enterprise B2B pipelines & commercial leasing leads in Noida Sector 135 (Candor TechSpace, Oxygen Business Park & Assotech).",
+    localOverview:
+      "Sector 135 houses flagship Expressway IT campuses including Candor TechSpace, Oxygen Business Park, and Assotech Business Cresterra. Brandmingo engineers ABM, Google Search, and LinkedIn retargeting funnels tailored for high-value enterprise sales teams.",
+    landmarks: ["Candor TechSpace Sec 135", "Oxygen Business Park", "Assotech Business Cresterra"],
+    metroStations: ["Noida Sector 137 Metro (Aqua Line)", "Noida Sector 142 Metro"],
+    hubs: ["Candor TechSpace", "Oxygen Park", "Assotech Cresterra", "Expressway IT Belt"],
+    industries: ["SaaS & IT/ITES", "Commercial Office Leasing", "Managed Services", "Consulting"],
+    costRange: "₹250–₹650 (Enterprise B2B & Commercial)",
+    nearbySlugs: ["noida-sector-132", "noida-sector-137", "noida-sector-142", "noida-expressway", "noida"],
+    faqs: [
+      {
+        q: "Do you handle B2B demo generation for IT firms in Sector 135?",
+        a: "Yes. Our funnels target founders, CTOs, and procurement heads with high-intent search terms and qualification questions that filter out irrelevant applicants.",
+      },
+    ],
+  },
+  {
+    slug: "noida-sector-137",
+    name: "Noida Sector 137",
+    state: "Uttar Pradesh",
+    type: "area",
+    regionGroup: "noida",
+    isPrimary: false,
+    pincode: "201305",
+    lat: "28.5064",
+    lng: "77.4048",
+    tagline: "Real Estate, Interior & Clinic Leads in Noida Sector 137",
+    h1: "Lead Generation Services in Noida Sector 137",
+    metaTitle: "Lead Generation Services in Noida Sector 137 | Brandmingo",
+    description:
+      "Verified property buyer, home interior, preschool & clinic lead generation services in Noida Sector 137 around Sector 137 Metro & Expressway societies.",
+    localOverview:
+      "With dense premium high-rise societies surrounding the Aqua Line metro, Sector 137 generates massive daily demand for residential brokerage, modular interiors, pediatric/dental clinics, preschools, and lifestyle brands. Our hyper-local radius funnels convert nearby residents into direct bookings.",
+    landmarks: ["Noida Sector 137 Metro", "Felix Hospital", "Expressway High-Rise Belt"],
+    metroStations: ["Noida Sector 137 Metro Station (Aqua Line)"],
+    hubs: ["Sector 137 Gated Societies", "Metro Commercial Strip", "Expressway Living Hub"],
+    industries: ["Real Estate Resale & Leasing", "Home Interiors", "Hospitals & Clinics", "Preschools & Fitness"],
+    costRange: "₹65–₹220 (Local/Clinics) | ₹180–₹420 (Real Estate/Interiors)",
+    nearbySlugs: ["noida-sector-135", "noida-sector-142", "noida-sector-132", "noida-expressway", "noida"],
+    faqs: [
+      {
+        q: "Which businesses benefit most from Sector 137 hyper-local ads?",
+        a: "Clinics, dental centers, preschools, interior studios, gyms, and resale property brokers see fast ROI with 3–6 km radius targeting around Sector 137 Metro.",
+      },
+    ],
+  },
+  {
+    slug: "noida-sector-144",
+    name: "Noida Sector 144",
+    state: "Uttar Pradesh",
+    type: "area",
+    regionGroup: "noida",
+    isPrimary: false,
+    pincode: "201306",
+    lat: "28.4900",
+    lng: "77.4200",
+    tagline: "Real Estate & Commercial Growth Leads in Sector 143–144",
+    h1: "Lead Generation Services in Noida Sector 144",
+    metaTitle: "Lead Generation Services in Noida Sector 144 | Brandmingo",
+    description:
+      "Generate verified residential & commercial investor inquiries in Noida Sector 143 & 144 along the Noida Expressway with Brandmingo.",
+    localOverview:
+      "Located between Sector 142 and Sector 150, Sectors 143 and 144 represent one of the Expressway's fastest-appreciating residential and corporate zones. Brandmingo helps developers, channel partners, and local brands capture pre-qualified buyers ahead of competitors.",
+    landmarks: ["Gulshan Dynasty Belt", "Sector 143–144 Expressway Plaza", "FNG Link"],
+    metroStations: ["Noida Sector 143 Metro", "Noida Sector 144 Metro (Aqua Line)"],
+    hubs: ["Sector 143–144 Residential", "FNG Expressway Corridor", "Expressway Commercial"],
+    industries: ["Luxury & Mid-Segment Real Estate", "Home Interiors", "Clinics & Education", "Commercial Leasing"],
+    costRange: "₹180–₹480 (Real Estate & Commercial)",
+    nearbySlugs: ["noida-sector-142", "noida-sector-150", "noida-expressway", "noida-sector-137", "greater-noida"],
+    faqs: [
+      {
+        q: "Can you capture NRI and NCR buyers for Sector 144 projects?",
+        a: "Yes. We segment Delhi NCR end-users, Ghaziabad/East Delhi upgraders, and NRI investors into separate high-converting ad funnels.",
+      },
+    ],
+  },
+  {
+    slug: "yamuna-expressway",
+    name: "Yamuna Expressway (Jewar)",
+    state: "Uttar Pradesh",
+    type: "area",
+    regionGroup: "noida",
+    isPrimary: true,
+    pincode: "203201",
+    lat: "28.3489",
+    lng: "77.5522",
+    tagline: "Jewar Airport Plots, Township & Real Estate Leads",
+    h1: "Lead Generation Services on Yamuna Expressway",
+    metaTitle: "Yamuna Expressway & Jewar Lead Generation | Brandmingo",
+    description:
+      "Get OTP-verified plot, villa & commercial investor leads near Jewar International Airport & Yamuna Expressway. Built for builders & authorized channel partners.",
+    localOverview:
+      "Fueled by Noida International Airport (Jewar), Film City, and industrial park developments, Yamuna Expressway is India's hottest real estate investment corridor. Generic lead forms attract brokers and low-budget browsers—Brandmingo filters by investment ticket size and OTP-verifies every phone number before delivery.",
+    landmarks: ["Noida International Airport (Jewar)", "Buddh International Circuit", "Galgotias & NIU Belt", "YEIDA Sectors 18 & 20"],
+    metroStations: ["Pari Chowk Metro Link", "Upcoming Airport Express Metro"],
+    hubs: ["YEIDA Sectors 18/20/22D", "Jewar Airport Corridor", "Film City Sector 21", "Gaur Yamuna City"],
+    industries: ["Residential Plots & Townships", "Commercial & Retail Investments", "Higher Education", "Industrial Land"],
+    costRange: "₹160–₹480 per verified investor inquiry",
+    nearbySlugs: ["greater-noida", "noida-sector-150", "noida-expressway", "greater-noida-west", "delhi-ncr"],
+    faqs: [
+      {
+        q: "Do you filter out brokers from Jewar Airport plot leads?",
+        a: "Yes. Our price-anchored ads, qualifying investment-timeline forms, and OTP verification drastically cut broker and non-serious inquiries.",
+      },
+    ],
+  },
 
   // ===================================================================
   // 3. DELHI NCR & TOP METROS (PAN-INDIA HUBS)
   // ===================================================================
+  {
+    slug: "delhi",
+    name: "Delhi",
+    state: "Delhi",
+    type: "city",
+    regionGroup: "ncr",
+    isPrimary: true,
+    pincode: "110001",
+    lat: "28.6139",
+    lng: "77.2090",
+    tagline: "#1 B2B, Real Estate & Clinic Lead Generation in Delhi",
+    h1: "Best Lead Generation Services in Delhi",
+    metaTitle: "Lead Generation Services in Delhi | Brandmingo Agency",
+    description:
+      "Verified B2B, real estate, healthcare & D2C lead generation services in Delhi (South, Central, West & East Delhi). Scaled from our nearby Noida Sector 62 HQ.",
+    localOverview:
+      "From corporate headquarters in Connaught Place and Nehru Place to affluent buyers in South Delhi (GK, Saket, Defence Colony) and high-volume SME belts in West & East Delhi, Delhi demands precision segmentation. Brandmingo builds Google Search & Meta Ads funnels tailored to each micro-market without burning budget on irrelevant clicks.",
+    landmarks: ["Connaught Place", "Nehru Place", "South Extension", "Aerocity", "Saket District Centre"],
+    metroStations: ["Rajiv Chowk", "Nehru Place", "Hauz Khas", "Lakshmi Nagar"],
+    hubs: ["South Delhi", "Connaught Place", "Nehru Place", "East Delhi", "West Delhi", "Dwarka", "Rohini"],
+    industries: ["B2B Enterprise & Consulting", "Healthcare & Aesthetic Clinics", "Real Estate & Luxury Interiors", "Education & Study Abroad", "D2C Brands"],
+    costRange: "₹180–₹650 (B2B/Real Estate) | ₹60–₹200 (Clinics/Local)",
+    nearbySlugs: ["delhi-ncr", "noida", "noida-sector-62", "ghaziabad", "gurgaon", "faridabad"],
+    faqs: [
+      {
+        q: "How fast can Brandmingo launch lead generation campaigns in Delhi?",
+        a: "From our Noida Sector 62 headquarters (20 mins from East/South Delhi via DND/NH-24), we audit, build landing pages, and go live in 3–5 business days.",
+      },
+      {
+        q: "Can you geo-target only South Delhi or specific Delhi pin codes?",
+        a: "Yes. We build pin-code and radius-locked campaigns so your ads only reach high-spending buyers in your chosen Delhi neighborhoods.",
+      },
+    ],
+  },
+  {
+    slug: "ghaziabad",
+    name: "Ghaziabad",
+    state: "Uttar Pradesh",
+    type: "city",
+    regionGroup: "ncr",
+    isPrimary: true,
+    pincode: "201001",
+    lat: "28.6692",
+    lng: "77.4538",
+    tagline: "Verified Local, Real Estate & B2B Leads in Ghaziabad",
+    h1: "Best Lead Generation Services in Ghaziabad",
+    metaTitle: "Lead Generation Services in Ghaziabad | Brandmingo Agency",
+    description:
+      "Scale sales in Indirapuram, Vaishali, Vasundhara & Raj Nagar Extension with Brandmingo's verified lead generation services in Ghaziabad.",
+    localOverview:
+      "Bordering Noida Sector 62 across NH-24, Ghaziabad combines booming residential townships (Indirapuram, Vaishali, Raj Nagar Extension, Crossings Republik) with strong industrial hubs (Sahibabad & Loni). Brandmingo delivers OTP-verified homebuyer, interior, school, clinic, and industrial B2B inquiries right into your sales team's WhatsApp.",
+    landmarks: ["Shipra Mall Indirapuram", "Vaishali Metro Belt", "Raj Nagar Extension", "Sahibabad Industrial Area"],
+    metroStations: ["Vaishali Metro", "Kaushambi Metro", "Shaheed Sthal (New Bus Adda)"],
+    hubs: ["Indirapuram", "Vaishali", "Vasundhara", "Raj Nagar Extension", "Crossings Republik", "Sahibabad"],
+    industries: ["Real Estate & Townships", "Home Interiors", "Schools & Colleges", "Hospitals & Clinics", "Industrial Manufacturing"],
+    costRange: "₹45–₹150 (Local/Clinics/Education) | ₹140–₹380 (Real Estate & B2B)",
+    nearbySlugs: ["noida-sector-62", "noida-sector-63", "noida", "delhi", "delhi-ncr", "greater-noida-west"],
+    faqs: [
+      {
+        q: "Are you close to Indirapuram and Vaishali in Ghaziabad?",
+        a: "Yes! Our HQ at ITHUM Tower, Sector 62 Noida is right across NH-24 — under 10 minutes from Indirapuram and 15 minutes from Vaishali.",
+      },
+    ],
+  },
+  {
+    slug: "faridabad",
+    name: "Faridabad",
+    state: "Haryana",
+    type: "city",
+    regionGroup: "ncr",
+    isPrimary: true,
+    pincode: "121001",
+    lat: "28.4089",
+    lng: "77.3178",
+    tagline: "Industrial, Real Estate & Clinic Leads in Faridabad",
+    h1: "Best Lead Generation Services in Faridabad",
+    metaTitle: "Lead Generation Services in Faridabad | Brandmingo Agency",
+    description:
+      "Generate verified industrial B2B, real estate & healthcare leads in Faridabad (Sector 15, NIT, Neharpar/Greater Faridabad & Mathura Road) with Brandmingo.",
+    localOverview:
+      "Faridabad is one of NCR's strongest manufacturing, auto-component, and residential expansion markets. From industrial factories along Mathura Road to new housing launches in Greater Faridabad (Neharpar), Brandmingo replaces unreliable cold databases with exclusive, verified Google & Meta Ads inquiries.",
+    landmarks: ["Crown Interiorz Mall", "Mathura Road Industrial Belt", "NIT Faridabad", "Greater Faridabad (Neharpar)"],
+    metroStations: ["Bata Chowk Metro", "Escorts Mujesar", "Neelam Chowk Ajronda"],
+    hubs: ["Greater Faridabad (Neharpar)", "Sector 15 & 16", "NIT Faridabad", "Mathura Road Belt", "Ballabgarh"],
+    industries: ["Manufacturing & Auto Parts", "Real Estate & Plots", "Hospitals & Clinics", "Education & Coaching", "Home Services"],
+    costRange: "₹150–₹440 (B2B/Real Estate) | ₹50–₹150 (Local/Clinics)",
+    nearbySlugs: ["delhi", "gurgaon", "delhi-ncr", "noida", "haryana"],
+    faqs: [
+      {
+        q: "Can Brandmingo generate B2B industrial leads for Faridabad factories?",
+        a: "Yes. We run Google Search and targeted B2B Meta funnels connecting Faridabad manufacturers with verified bulk buyers, OEMs, and dealers pan-India.",
+      },
+    ],
+  },
   {
     slug: "delhi-ncr",
     name: "Delhi NCR",
@@ -650,7 +924,7 @@ export const LOCATIONS = [
     tagline: "Top Performance Marketing & Lead Generation Agency in Delhi NCR",
     h1: "Best Lead Generation Services in Delhi NCR",
     description:
-      "Scale your revenue with the best lead generation company in Delhi NCR. High-converting paid media campaigns, pre-qualified sales leads, and automated CRM pipelines across Noida, Delhi, Gurgaon & Ghaziabad by Brandmingo.",
+      "OTP-verified B2B, real estate & D2C lead generation across Noida, Delhi, Gurgaon, Ghaziabad & Faridabad. 5.0★ rated Brandmingo agency. Free call!",
     hubs: ["Noida", "Connaught Place", "South Delhi", "Nehru Place", "Gurgaon Cyber City", "Ghaziabad"],
     industries: ["D2C Brands", "B2B Enterprise", "Real Estate", "Financial Services", "Education", "Healthcare"],
     nearbySlugs: ["noida", "gurgaon", "greater-noida", "haryana", "uttar-pradesh"],
@@ -813,6 +1087,149 @@ export const LOCATIONS = [
     hubs: ["Vijay Nagar", "AB Road", "Palasia", "Super Corridor", "Pithampur"],
     industries: ["Education & Colleges", "Real Estate", "Food & Agri-D2C", "Textile"],
   },
+  {
+    slug: "surat",
+    name: "Surat",
+    state: "Gujarat",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Textile, Diamond & Real Estate Lead Generation in Surat",
+    h1: "Best Lead Generation Services in Surat",
+    description:
+      "Drive verified B2B wholesale, textile export, jewelry & luxury property leads across Surat (Vesu, Adajan, Ring Road & Hazira) with Brandmingo.",
+    hubs: ["Vesu", "Adajan", "Ring Road Textile Market", "Varachha", "Hazira"],
+    industries: ["Textiles & Wholesale", "Diamonds & Jewelry", "Real Estate", "D2C Apparel", "Exports"],
+  },
+  {
+    slug: "nagpur",
+    name: "Nagpur",
+    state: "Maharashtra",
+    type: "city",
+    regionGroup: "india",
+    tagline: "MIHAN, Real Estate & Education Leads in Nagpur",
+    h1: "Best Lead Generation Services in Nagpur",
+    description:
+      "Capture verified plot, healthcare, education & B2B inquiries across Nagpur (MIHAN, Dharampeth, Wardha Road & Hingna) with Brandmingo.",
+    hubs: ["MIHAN", "Wardha Road", "Dharampeth", "Sitabuldi", "Hingna MIDC"],
+    industries: ["Real Estate & Plots", "Healthcare & Clinics", "Logistics & Warehousing", "Education"],
+  },
+  {
+    slug: "coimbatore",
+    name: "Coimbatore",
+    state: "Tamil Nadu",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Manufacturing, SaaS & Healthcare Leads in Coimbatore",
+    h1: "Best Lead Generation Services in Coimbatore",
+    description:
+      "Generate exclusive industrial machinery, textile, IT & real estate buyer leads across Coimbatore with Brandmingo's Meta & Google Ads funnels.",
+    hubs: ["Peelamedu", "TIDEL Park", "Avinashi Road", "RS Puram", "Gandhipuram"],
+    industries: ["Industrial Engineering", "Textiles", "IT & SaaS", "Hospitals & Real Estate"],
+  },
+  {
+    slug: "kochi",
+    name: "Kochi",
+    state: "Kerala",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Tourism, Real Estate & IT Lead Generation in Kochi",
+    h1: "Best Lead Generation Services in Kochi",
+    description:
+      "Scale NRI real estate, hospitality, study-abroad & IT service leads in Kochi (Infopark, Edappally, Kakkanad & Marine Drive) with Brandmingo.",
+    hubs: ["Infopark Kakkanad", "Edappally", "MG Road", "Marine Drive", "Aluva"],
+    industries: ["NRI Real Estate", "Study Abroad", "Medical Tourism", "IT Services"],
+  },
+  {
+    slug: "bhopal",
+    name: "Bhopal",
+    state: "Madhya Pradesh",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Education, Real Estate & Healthcare Leads in Bhopal",
+    h1: "Best Lead Generation Services in Bhopal",
+    description:
+      "Get OTP-verified inquiries for colleges, real estate townships, clinics & local businesses across Bhopal with Brandmingo.",
+    hubs: ["MP Nagar", "Arera Colony", "Kolar Road", "Hoshangabad Road", "Bairagarh"],
+    industries: ["Higher Education", "Real Estate", "Healthcare Clinics", "Local Services"],
+  },
+  {
+    slug: "dehradun",
+    name: "Dehradun",
+    state: "Uttarakhand",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Education, Luxury Villas & Hospitality Leads in Dehradun",
+    h1: "Best Lead Generation Services in Dehradun",
+    description:
+      "Generate verified admissions, second-home villa buyers & hospitality bookings in Dehradun (Rajpur Road, Sahastradhara & GMS Road) with Brandmingo.",
+    hubs: ["Rajpur Road", "Sahastradhara Road", "GMS Road", "Prem Nagar", "Clement Town"],
+    industries: ["Boarding Schools & Colleges", "Luxury Villas & Plots", "Hospitality & Resorts", "Healthcare"],
+  },
+  {
+    slug: "kanpur",
+    name: "Kanpur",
+    state: "Uttar Pradesh",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Manufacturing, Coaching & Real Estate Leads in Kanpur",
+    h1: "Best Lead Generation Services in Kanpur",
+    description:
+      "Scale B2B wholesale, leather/textile export, coaching & property inquiries in Kanpur (Civil Lines, Swaroop Nagar & Kakadeo) with Brandmingo.",
+    hubs: ["Civil Lines", "Swaroop Nagar", "Kakadeo", "Kidwai Nagar", "Panki Industrial Area"],
+    industries: ["Manufacturing & Exports", "Coaching & Education", "Real Estate", "Healthcare"],
+  },
+  {
+    slug: "agra",
+    name: "Agra",
+    state: "Uttar Pradesh",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Hospitality, Retail & Real Estate Leads in Agra",
+    h1: "Best Lead Generation Services in Agra",
+    description:
+      "Capture verified hotel bookings, showroom footfall, footwear export & real estate leads in Agra with Brandmingo's hyper-local paid media.",
+    hubs: ["Sanjay Place", "Fatehabad Road", "Dayalbagh", "Sikandra", "Kamla Nagar"],
+    industries: ["Hospitality & Tourism", "Footwear & Exports", "Real Estate", "Healthcare & Clinics"],
+  },
+  {
+    slug: "varanasi",
+    name: "Varanasi",
+    state: "Uttar Pradesh",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Tourism, Education & Healthcare Leads in Varanasi",
+    h1: "Best Lead Generation Services in Varanasi",
+    description:
+      "Drive high-intent patient bookings, college admissions, property inquiries & hospitality leads across Varanasi with Brandmingo.",
+    hubs: ["Sigra", "Lanka", "Bhelupur", "Cantt", "Mahmoorganj"],
+    industries: ["Hospitality & Spiritual Tourism", "Education", "Hospitals", "Handloom & Retail"],
+  },
+  {
+    slug: "meerut",
+    name: "Meerut",
+    state: "Uttar Pradesh",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Sports Goods, Real Estate & Education Leads in Meerut",
+    h1: "Best Lead Generation Services in Meerut",
+    description:
+      "Scale B2B distributor inquiries, housing site visits & school/college admissions in Meerut (close to our Noida Sector 62 HQ) with Brandmingo.",
+    hubs: ["Shastri Nagar", "Modipuram", "Delhi Road", "Ganga Nagar", "Partapur Industrial Area"],
+    industries: ["Sports Goods & Exports", "Real Estate", "Education", "Healthcare & Manufacturing"],
+  },
+  {
+    slug: "ludhiana",
+    name: "Ludhiana",
+    state: "Punjab",
+    type: "city",
+    regionGroup: "india",
+    tagline: "Industrial, Apparel & Study Abroad Leads in Ludhiana",
+    h1: "Best Lead Generation Services in Ludhiana",
+    description:
+      "Generate verified B2B dealer orders, apparel/hosiery wholesale & overseas education inquiries across Ludhiana with Brandmingo.",
+    hubs: ["Ferozepur Road", "Model Town", "Sarabha Nagar", "Focal Point", "Civil Lines"],
+    industries: ["Hosiery & Apparel B2B", "Manufacturing & Auto Parts", "Study Abroad & Visa", "Real Estate"],
+  },
 
   // ===================================================================
   // 4. TOP STATES (STATE-WISE COVERAGE)
@@ -930,7 +1347,7 @@ export const LOCATIONS = [
     tagline: "B2B & Retail Lead Generation in West Bengal",
     h1: "Best Lead Generation Services in West Bengal",
     description:
-      "Serving Kolkata, Howrah, Durgapur, and Siliguri with ROI-driven customer acquisition campaigns.",
+      "Drive OTP-verified B2B, retail, education & real estate leads in Kolkata, Howrah, Durgapur & Siliguri with Brandmingo's high-ROI paid ad funnels.",
     hubs: ["Kolkata", "Howrah", "Durgapur", "Siliguri", "Asansol"],
     industries: ["Steel & Heavy Industry", "Education", "Retail E-Commerce", "Healthcare"],
   },

@@ -159,12 +159,26 @@ export default function RealCampaigns() {
 
   // Auto-advance slider every 8.5 seconds when not hovered
   useEffect(() => {
-    if (isPaused) return;
+    if (isPaused || lightboxImage) return;
     const interval = setInterval(() => {
       nextSlide();
     }, 8500);
     return () => clearInterval(interval);
-  }, [isPaused, nextSlide]);
+  }, [isPaused, lightboxImage, nextSlide]);
+
+  // Close lightbox on Escape key and lock body scroll
+  useEffect(() => {
+    if (!lightboxImage) return;
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") setLightboxImage(null);
+    };
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [lightboxImage]);
 
   const currentStudy = caseStudies[activeSlide];
 
@@ -231,22 +245,22 @@ export default function RealCampaigns() {
             MAIN SLIDER CARD WRAPPER WITH SLEEK FLOATING ARROWS
             =================================================================== */}
         <div className="relative max-w-6xl mx-auto">
-          {/* Floating Left Navigation Arrow */}
+          {/* Floating Left Navigation Arrow (xl+ where outer gutter has ample room) */}
           <button
             type="button"
             onClick={prevSlide}
             aria-label="Previous Case Study"
-            className="hidden md:flex absolute -left-5 sm:-left-6 lg:-left-6 top-1/2 -translate-y-1/2 z-30 w-10 h-10 lg:w-11 lg:h-11 rounded-full bg-white border border-slate-200 text-slate-700 hover:text-white hover:bg-[#fb8002] hover:border-[#fb8002] shadow-md items-center justify-center transition-all duration-200 hover:scale-105 active:scale-95 cursor-pointer"
+            className="hidden xl:flex absolute -left-6 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-white border border-slate-200 text-slate-700 hover:text-white hover:bg-[#fb8002] hover:border-[#fb8002] shadow-md items-center justify-center transition-all duration-200 hover:scale-105 active:scale-95 cursor-pointer"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
 
-          {/* Floating Right Navigation Arrow */}
+          {/* Floating Right Navigation Arrow (xl+ where outer gutter has ample room) */}
           <button
             type="button"
             onClick={nextSlide}
             aria-label="Next Case Study"
-            className="hidden md:flex absolute -right-5 sm:-right-6 lg:-right-6 top-1/2 -translate-y-1/2 z-30 w-10 h-10 lg:w-11 lg:h-11 rounded-full bg-white border border-slate-200 text-slate-700 hover:text-white hover:bg-[#fb8002] hover:border-[#fb8002] shadow-md items-center justify-center transition-all duration-200 hover:scale-105 active:scale-95 cursor-pointer"
+            className="hidden xl:flex absolute -right-6 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-white border border-slate-200 text-slate-700 hover:text-white hover:bg-[#fb8002] hover:border-[#fb8002] shadow-md items-center justify-center transition-all duration-200 hover:scale-105 active:scale-95 cursor-pointer"
           >
             <ChevronRight className="w-5 h-5" />
           </button>
@@ -391,22 +405,42 @@ export default function RealCampaigns() {
           </div>
 
           {/* ===================================================================
-              PAGINATION DOTS (CENTERED BELOW MAIN CARD)
+              PAGINATION DOTS (+ INLINE PREV/NEXT ARROWS BELOW XL)
               =================================================================== */}
-          <div className="flex items-center justify-center gap-2 pt-4 sm:pt-5">
-            {caseStudies.map((study, idx) => (
-              <button
-                key={study.id}
-                type="button"
-                onClick={() => setActiveSlide(idx)}
-                aria-label={`Go to case study slide ${idx + 1}`}
-                className={`transition-all duration-300 rounded-full cursor-pointer ${
-                  activeSlide === idx
-                    ? "w-7 h-2 bg-[#fb8002]"
-                    : "w-2 h-2 bg-slate-300 hover:bg-slate-400"
-                }`}
-              />
-            ))}
+          <div className="flex items-center justify-center gap-3 pt-4 sm:pt-5">
+            <button
+              type="button"
+              onClick={prevSlide}
+              aria-label="Previous Case Study"
+              className="xl:hidden w-8 h-8 rounded-full bg-white border border-slate-200 text-slate-600 hover:text-white hover:bg-[#fb8002] hover:border-[#fb8002] shadow-2xs flex items-center justify-center transition-all active:scale-95 cursor-pointer"
+            >
+              <ChevronLeft className="w-4 h-4" />
+            </button>
+
+            <div className="flex items-center gap-2">
+              {caseStudies.map((study, idx) => (
+                <button
+                  key={study.id}
+                  type="button"
+                  onClick={() => setActiveSlide(idx)}
+                  aria-label={`Go to case study slide ${idx + 1}`}
+                  className={`transition-all duration-300 rounded-full cursor-pointer ${
+                    activeSlide === idx
+                      ? "w-7 h-2 bg-[#fb8002]"
+                      : "w-2 h-2 bg-slate-300 hover:bg-slate-400"
+                  }`}
+                />
+              ))}
+            </div>
+
+            <button
+              type="button"
+              onClick={nextSlide}
+              aria-label="Next Case Study"
+              className="xl:hidden w-8 h-8 rounded-full bg-white border border-slate-200 text-slate-600 hover:text-white hover:bg-[#fb8002] hover:border-[#fb8002] shadow-2xs flex items-center justify-center transition-all active:scale-95 cursor-pointer"
+            >
+              <ChevronRight className="w-4 h-4" />
+            </button>
           </div>
 
           {/* ===================================================================
@@ -500,8 +534,8 @@ export default function RealCampaigns() {
             </div>
 
             {/* Clean Canvas Displaying Image Without Letterbox Distortions */}
-            <div className="relative w-full max-h-[75vh] overflow-auto bg-white flex items-center justify-center p-2 sm:p-4">
-              <div className="relative w-full aspect-[2.2/1] min-h-[260px] sm:min-h-[380px]">
+            <div className="relative w-full max-h-[75dvh] overflow-auto bg-white flex items-center justify-center p-2 sm:p-4">
+              <div className="relative w-full aspect-[2.2/1] min-h-[160px] sm:min-h-[340px]">
                 <Image
                   src={lightboxImage.imageSrc}
                   alt={lightboxImage.imageAlt}

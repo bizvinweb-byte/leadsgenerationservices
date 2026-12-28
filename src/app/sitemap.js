@@ -8,9 +8,11 @@ export default function sitemap() {
 
   const staticHubs = [
     { url: baseUrl, lastModified: currentDate, changeFrequency: "daily", priority: 1.0 },
+    { url: `${baseUrl}/lead-generation-services-near-me`, lastModified: currentDate, changeFrequency: "daily", priority: 0.97 },
     { url: `${baseUrl}/services`, lastModified: currentDate, changeFrequency: "weekly", priority: 0.96 },
     { url: `${baseUrl}/locations`, lastModified: currentDate, changeFrequency: "daily", priority: 0.95 },
     { url: `${baseUrl}/blog`, lastModified: currentDate, changeFrequency: "weekly", priority: 0.90 },
+    { url: `${baseUrl}/html-sitemap`, lastModified: currentDate, changeFrequency: "weekly", priority: 0.70 },
   ];
 
   const serviceEntries = SERVICES.map((svc) => ({

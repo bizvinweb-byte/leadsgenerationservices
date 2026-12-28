@@ -29,8 +29,19 @@ export default function Home() {
         "@type": "ProfessionalService",
         "@id": "https://leadsgenerationservices.in/#service",
         name: "Lead Generation Services in Noida by Brandmingo",
-        alternateName: "Brandmingo Media Private Limited",
+        alternateName: [
+          "Brandmingo Media Private Limited",
+          "Leads Generation Services in Noida Sector 62",
+          "Lead Generation Agency Near Me - Brandmingo Noida",
+        ],
         url: "https://leadsgenerationservices.in",
+        sameAs: [
+          "https://brandmingo.com/",
+          "https://www.linkedin.com/company/brandmingo",
+          "https://instagram.com/brandmingo",
+          "https://www.facebook.com/brandmingo",
+          "https://x.com/brandmingo",
+        ],
         hasMap: "https://www.google.com/maps/search/?api=1&query=Brandmingo+Media+Private+Limited+ITHUM+TOWER+B-806+Sector+62+Noida",
         parentOrganization: {
           "@id": "https://brandmingo.com/#organization",
@@ -38,6 +49,15 @@ export default function Home() {
         image: "https://leadsgenerationservices.in/images/logo/blacktransprint.png",
         telephone: "+91-9990613140",
         priceRange: "$$",
+        serviceArea: {
+          "@type": "GeoCircle",
+          geoMidpoint: {
+            "@type": "GeoCoordinates",
+            latitude: 28.628,
+            longitude: 77.3649,
+          },
+          geoRadius: 50000,
+        },
         aggregateRating: {
           "@type": "AggregateRating",
           ratingValue: "5.0",
@@ -74,12 +94,16 @@ export default function Home() {
           { "@type": "Country", name: "India" },
         ],
         knowsAbout: [
-          "Lead Generation Services in Noida",
+          "Lead Generation Services",
+          "Leads Generation Services in Noida",
+          "Lead Generation Services in Noida Sector 62",
+          "Lead Generation Services Near Me",
           "B2B Lead Generation",
           "Real Estate Lead Generation",
           "Meta Ads Funnel Optimization",
           "Google Ads Lead Generation",
           "Performance Marketing",
+          "OTP Verified Lead Funnels",
         ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",

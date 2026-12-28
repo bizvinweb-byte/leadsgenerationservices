@@ -113,12 +113,12 @@ export default function NoidaHubs() {
             >
               <div>
                 {/* Sector Pin & Category Badge */}
-                <div className="flex items-center justify-between gap-2 mb-3">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#fff5ec] border border-[#ffeedd] text-xs font-bold text-[#fb8002]">
-                    <MapPin className="w-3 h-3 text-[#fb8002]" />
+                    <MapPin className="w-3 h-3 text-[#fb8002] shrink-0" />
                     <span>{hub.sector}</span>
                   </span>
-                  <span className="text-[11px] font-semibold text-slate-500 bg-slate-50 px-2.5 py-0.5 rounded-md border border-slate-100">
+                  <span className="text-[10.5px] sm:text-[11px] font-semibold text-slate-500 bg-slate-50 px-2.5 py-0.5 rounded-md border border-slate-100">
                     {hub.badge}
                   </span>
                 </div>
@@ -244,6 +244,52 @@ export default function NoidaHubs() {
             </div>
           </div>
 
+          {/* Structured HTML Comparison Table (Highly Extractable by Google AI Overviews) */}
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-slate-200/90 bg-white">
+            <table className="w-full text-left text-xs sm:text-[13px]">
+              <thead className="bg-slate-50 border-b border-slate-200 text-slate-900">
+                <tr>
+                  <th className="px-4 py-3 font-bold">Feature</th>
+                  <th className="px-4 py-3 font-bold text-[#fb8002]">Brandmingo (Sector 62 HQ)</th>
+                  <th className="px-4 py-3 font-bold text-slate-600">Generic Agencies</th>
+                  <th className="px-4 py-3 font-bold text-slate-600">Database Sellers</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 text-slate-700">
+                <tr>
+                  <td className="px-4 py-2.5 font-semibold text-slate-900">Lead Exclusivity</td>
+                  <td className="px-4 py-2.5 font-semibold text-emerald-700">100% Exclusive</td>
+                  <td className="px-4 py-2.5">Often Shared</td>
+                  <td className="px-4 py-2.5 text-red-600">Resold to 20+</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-2.5 font-semibold text-slate-900">OTP Phone Verification</td>
+                  <td className="px-4 py-2.5 font-semibold text-emerald-700">Included</td>
+                  <td className="px-4 py-2.5">Rarely Offered</td>
+                  <td className="px-4 py-2.5 text-red-600">None</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-2.5 font-semibold text-slate-900">Typical B2B / Property CPL</td>
+                  <td className="px-4 py-2.5 font-semibold text-slate-900">₹180–₹650 (Qualified)</td>
+                  <td className="px-4 py-2.5">Unpredictable</td>
+                  <td className="px-4 py-2.5">Cheap but Junk</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-2.5 font-semibold text-slate-900">CRM &amp; WhatsApp Sync</td>
+                  <td className="px-4 py-2.5 font-semibold text-emerald-700">&lt; 60 Seconds Live</td>
+                  <td className="px-4 py-2.5">Manual CSV</td>
+                  <td className="px-4 py-2.5 text-red-600">Static Excel</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-2.5 font-semibold text-slate-900">Local Office in Noida</td>
+                  <td className="px-4 py-2.5 font-semibold text-slate-900">ITHUM Tower, Sector 62</td>
+                  <td className="px-4 py-2.5">Remote Only</td>
+                  <td className="px-4 py-2.5">Unverified</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
           {/* Internal Link to Dedicated Noida Location Page */}
           <div className="mt-6 pt-5 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
             <div>
@@ -254,7 +300,7 @@ export default function NoidaHubs() {
                 Explore our full Noida city coverage and live performance metrics.
               </p>
             </div>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center justify-center sm:justify-end gap-3 shrink-0">
               <Link
                 href="/locations/noida"
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-[#fb8002] hover:text-[#e07000] hover:underline"

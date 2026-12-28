@@ -208,7 +208,7 @@ export default function TrustedBrands() {
             {brandLogos.map((brand, index) => (
               <div
                 key={index}
-                className="w-[160px] sm:w-[185px] lg:w-[205px] h-[90px] sm:h-[100px] lg:h-[110px] rounded-2xl bg-white border border-slate-200/90 shadow-[0_2px_8px_rgba(15,23,42,0.03)] hover:shadow-md hover:border-[#fb8002]/45 transition-all duration-300 flex items-center justify-center p-2.5 sm:p-3 group shrink-0 select-none cursor-pointer"
+                className="w-[148px] sm:w-[185px] lg:w-[205px] h-[84px] sm:h-[100px] lg:h-[110px] rounded-2xl bg-white border border-slate-200/90 shadow-[0_2px_8px_rgba(15,23,42,0.03)] hover:shadow-md hover:border-[#fb8002]/45 transition-all duration-300 flex items-center justify-center p-2.5 sm:p-3 group shrink-0 select-none cursor-pointer"
               >
                 <div className="relative w-full h-full flex items-center justify-center">
                   <Image
@@ -227,9 +227,9 @@ export default function TrustedBrands() {
           {/* ===================================================================
               BOTTOM CONTROLS BAR: Segmented Progress Bar (Center) & Arrows (Right)
               =================================================================== */}
-          <div className="mt-8 flex items-center justify-between sm:justify-center relative">
+          <div className="mt-6 sm:mt-8 flex items-center justify-between sm:justify-center relative gap-3">
             {/* Center: Segmented Progress Bar (Matching reference UI) */}
-            <div className="flex items-center gap-2 mx-auto">
+            <div className="flex items-center gap-1.5 sm:gap-2">
               {[...Array(totalSlides)].map((_, idx) => (
                 <button
                   key={idx}

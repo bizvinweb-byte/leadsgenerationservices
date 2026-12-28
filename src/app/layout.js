@@ -10,15 +10,21 @@ const poppins = Poppins({
 
 export const metadata = {
   title: {
-    default: "Lead Generation Services in Noida | 3x Verified B2B & Real Estate Leads - Brandmingo",
+    default: "Lead Generation Services in Noida | Brandmingo (Sector 62)",
     template: "%s",
   },
   description:
-    "Get OTP-verified, high-intent B2B, SaaS & real estate leads in Noida with Meta & Google Ads funnels by Brandmingo. 120+ brands scaled at 3.8x avg ROAS. Book your free strategy call!",
+    "Top-rated leads generation services in Noida Sector 62 & near you by Brandmingo (brandmingo.com). Get OTP-verified B2B & real estate leads. Book a free call!",
   keywords: [
     "lead generation services in Noida",
     "leads generation services in Noida",
+    "leads generation services",
     "lead generation services",
+    "leads generation services near by me",
+    "lead generation services near me",
+    "lead generation agency near me",
+    "leads generation services in noida sector 62",
+    "lead generation services in noida sector 62",
     "lead generation company in Noida",
     "best lead generation company in Noida for real estate",
     "B2B lead generation companies in Noida Sector 62",
@@ -29,6 +35,10 @@ export const metadata = {
     "lead generation services Noida Expressway",
     "lead generation services Greater Noida",
     "lead generation services in Delhi NCR",
+    "lead generation services in Gurgaon",
+    "lead generation services in Delhi",
+    "lead generation services in Ghaziabad",
+    "lead generation services in Faridabad",
     "B2B lead generation services India",
     "lead generation agency India",
     "Facebook ads lead generation India",
@@ -37,6 +47,8 @@ export const metadata = {
     "qualified leads for business",
     "lead generation cost in India",
     "best lead generation service in noida",
+    "brandmingo",
+    "brandmingo.com",
     "brandmingo noida",
     "brandmingo lead generation",
   ],
@@ -75,24 +87,24 @@ export const metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://leadsgenerationservices.in",
-    siteName: "Lead Generation Services in Noida | Brandmingo",
-    title: "Lead Generation Services in Noida | 3x Verified B2B & Real Estate Leads - Brandmingo",
+    siteName: "Brandmingo - Lead Generation Services in Noida",
+    title: "Lead Generation Services in Noida | Brandmingo (Sector 62)",
     description:
-      "Get OTP-verified, high-intent B2B, SaaS & real estate leads in Noida with Meta & Google Ads funnels by Brandmingo. 120+ brands scaled at 3.8x avg ROAS.",
+      "Verified B2B, SaaS & real estate lead generation services in Noida Sector 62 & across India by Brandmingo (brandmingo.com). 120+ brands scaled at 3.8x avg ROAS.",
     images: [
       {
         url: "/images/logo/blacktransprint.png",
         width: 1200,
         height: 630,
-        alt: "Brandmingo - Lead Generation Services in Noida",
+        alt: "Brandmingo - Lead Generation Services in Noida Sector 62",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lead Generation Services in Noida | 3x Verified Leads - Brandmingo",
+    title: "Lead Generation Services in Noida | Brandmingo (Sector 62)",
     description:
-      "Get OTP-verified, high-intent B2B & real estate leads in Noida with Meta & Google Ads funnels by Brandmingo. Book your free strategy call!",
+      "OTP-verified B2B, SaaS & real estate leads in Noida Sector 62 & near you by Brandmingo. Book a free strategy call!",
     images: ["/images/logo/blacktransprint.png"],
   },
   category: "Business & Marketing",
@@ -105,7 +117,7 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  // Global Organization + WebSite schema only (prevents duplicate FAQPage/BreadcrumbList on subpages!)
+  // Global Organization + WebSite schema linked directly to brandmingo.com
   const globalJsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -113,8 +125,10 @@ export default function RootLayout({ children }) {
         "@type": "Organization",
         "@id": "https://brandmingo.com/#organization",
         name: "Brandmingo",
+        alternateName: ["Brandmingo Media", "Brandmingo Lead Generation Services"],
         legalName: "Brandmingo Media Private Limited",
         url: "https://brandmingo.com",
+        mainEntityOfPage: "https://leadsgenerationservices.in",
         address: {
           "@type": "PostalAddress",
           streetAddress: "8th Floor, ITHUM TOWER, B-806, Block A, Sector 62",
@@ -123,11 +137,18 @@ export default function RootLayout({ children }) {
           postalCode: "201309",
           addressCountry: "IN",
         },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 28.628,
+          longitude: 77.3649,
+        },
         logo: {
           "@type": "ImageObject",
           url: "https://leadsgenerationservices.in/images/logo/blacktransprint.png",
         },
         sameAs: [
+          "https://brandmingo.com/",
+          "https://leadsgenerationservices.in/",
           "https://www.linkedin.com/company/brandmingo",
           "https://instagram.com/brandmingo",
           "https://www.facebook.com/brandmingo",
@@ -145,8 +166,12 @@ export default function RootLayout({ children }) {
         "@type": "WebSite",
         "@id": "https://leadsgenerationservices.in/#website",
         url: "https://leadsgenerationservices.in",
-        name: "Lead Generation Services in Noida | Brandmingo",
+        name: "Brandmingo - Lead Generation Services in Noida & India",
+        alternateName: "Leads Generation Services by Brandmingo",
         publisher: {
+          "@id": "https://brandmingo.com/#organization",
+        },
+        about: {
           "@id": "https://brandmingo.com/#organization",
         },
         inLanguage: "en-IN",

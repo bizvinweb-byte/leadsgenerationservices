@@ -71,7 +71,7 @@ export default function GetStarted() {
             </div>
 
             {/* Main Headline */}
-            <h2 className="text-3xl sm:text-4xl lg:text-[46px] font-bold text-[#0b0f19] tracking-tight leading-[1.15]">
+            <h2 className="text-[26px] sm:text-4xl lg:text-[42px] xl:text-[46px] font-bold text-[#0b0f19] tracking-tight leading-[1.15] text-balance">
               Ready to Scale
               <br />
               Your Pipeline

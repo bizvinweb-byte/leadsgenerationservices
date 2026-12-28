@@ -89,18 +89,22 @@ export default function Footer() {
 
   const popularSearches = [
     { label: "Lead Generation Services in Noida", href: "/locations/noida" },
-    { label: "Lead Generation Company in Noida", href: "/locations/noida" },
-    { label: "B2B Lead Generation Noida Sector 62", href: "/locations/noida-sector-62" },
+    { label: "Leads Generation Services Near By Me", href: "/lead-generation-services-near-me" },
+    { label: "Lead Generation Services in Noida Sector 62", href: "/locations/noida-sector-62" },
     { label: "Industrial Leads Noida Sector 63", href: "/locations/noida-sector-63" },
     { label: "Real Estate Lead Generation Noida Expressway", href: "/locations/noida-expressway" },
     { label: "Luxury Property Leads Sector 150", href: "/locations/noida-sector-150" },
+    { label: "Yamuna Expressway & Jewar Leads", href: "/locations/yamuna-expressway" },
     { label: "Retail & Clinic Leads Sector 18", href: "/locations/noida-sector-18" },
     { label: "Greater Noida Lead Generation", href: "/locations/greater-noida" },
     { label: "Noida Extension Lead Generation", href: "/locations/greater-noida-west" },
+    { label: "Lead Generation Services in Delhi", href: "/locations/delhi" },
+    { label: "Lead Generation Services in Ghaziabad", href: "/locations/ghaziabad" },
+    { label: "Lead Generation Services in Faridabad", href: "/locations/faridabad" },
+    { label: "Lead Generation Services in Gurgaon", href: "/locations/gurgaon" },
     { label: "Lead Generation Services in Delhi NCR", href: "/locations/delhi-ncr" },
-    { label: "Corporate Leads Noida Sector 142", href: "/locations/noida-sector-142" },
-    { label: "Commercial Leads Noida Sector 132", href: "/locations/noida-sector-132" },
-    { label: "All Noida Service Areas", href: "/locations" },
+    { label: "Sector 62 Buyer's Guide (2026)", href: "/blog/how-to-choose-lead-generation-company-noida-sector-62" },
+    { label: "All Service Areas", href: "/locations" },
   ];
 
   return (
@@ -113,9 +117,9 @@ export default function Footer() {
 
       <div className="site-container relative z-10">
         {/* ===================================================================
-            TOP MAIN SECTION: 5 Columns (Desktop) / Smart Accordions (Mobile)
+            TOP MAIN SECTION: 5 Columns (xl+) / 3 Columns (lg) / 2 Columns (md) / Accordions (Mobile)
             =================================================================== */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.3fr_0.85fr_0.9fr_0.75fr_1.4fr] gap-6 lg:gap-8 pb-6 sm:pb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[1.35fr_0.85fr_0.9fr_0.8fr_1.35fr] gap-6 lg:gap-7 pb-6 sm:pb-8">
           {/* Column 1: Brand Info & 3 Badges in 1 Single Row */}
           <div className="space-y-3">
             <Link href="/" className="inline-block group focus:outline-none" aria-label="Brandmingo Homepage">
@@ -156,8 +160,8 @@ export default function Footer() {
               </div>
             </div>
 
-            {/* 3 Trust Badges in 1 Row (No Scrollbar, Responsive Flex) */}
-            <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-2.5 pt-1">
+            {/* 3 Trust Badges (Wraps gracefully on narrow viewports & 1024px) */}
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2.5 pt-1">
               {/* Badge 1 */}
               <div className="flex items-center gap-1.5 shrink-0">
                 <div className="w-7 h-7 rounded-full bg-white/20 backdrop-blur-xs flex items-center justify-center shrink-0 shadow-xs">
@@ -193,13 +197,13 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Column 2: Services (Desktop: Open List | Mobile: Tap to Expand) */}
-          <div className="border-t border-white/15 pt-3 lg:border-t-0 lg:pt-0">
+          {/* Column 2: Services (Tablet/Desktop: Open List | Mobile: Tap to Expand) */}
+          <div className="border-t border-white/15 pt-3 md:border-t-0 md:pt-0">
             {/* Mobile Header (Tap to toggle) */}
             <button
               type="button"
               onClick={() => toggleSection("services")}
-              className="w-full flex items-center justify-between text-left lg:hidden py-1"
+              className="w-full flex items-center justify-between text-left md:hidden py-1"
             >
               <h3 className="text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white">
                 Services
@@ -211,15 +215,15 @@ export default function Footer() {
               />
             </button>
 
-            {/* Desktop Static Header */}
-            <h3 className="hidden lg:block text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white mb-2.5">
+            {/* Tablet / Desktop Static Header */}
+            <h3 className="hidden md:block text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white mb-2.5">
               Services
             </h3>
 
             {/* Links List - clicking opens strategy call popup */}
             <ul
-              className={`space-y-1.5 pt-1.5 lg:pt-0 ${
-                openSection === "services" ? "block" : "hidden lg:block"
+              className={`space-y-1.5 pt-1.5 md:pt-0 ${
+                openSection === "services" ? "block" : "hidden md:block"
               }`}
             >
               {servicesLinks.map((item) => (
@@ -237,12 +241,12 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 3: Solutions (Desktop: Open List | Mobile: Tap to Expand) */}
-          <div className="border-t border-white/15 pt-3 lg:border-t-0 lg:pt-0">
+          {/* Column 3: Solutions (Tablet/Desktop: Open List | Mobile: Tap to Expand) */}
+          <div className="border-t border-white/15 pt-3 md:border-t-0 md:pt-0">
             <button
               type="button"
               onClick={() => toggleSection("solutions")}
-              className="w-full flex items-center justify-between text-left lg:hidden py-1"
+              className="w-full flex items-center justify-between text-left md:hidden py-1"
             >
               <h3 className="text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white">
                 Solutions
@@ -254,14 +258,14 @@ export default function Footer() {
               />
             </button>
 
-            <h3 className="hidden lg:block text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white mb-2.5">
+            <h3 className="hidden md:block text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white mb-2.5">
               Solutions
             </h3>
 
             {/* Links List - clicking opens strategy call popup */}
             <ul
-              className={`space-y-1.5 pt-1.5 lg:pt-0 ${
-                openSection === "solutions" ? "block" : "hidden lg:block"
+              className={`space-y-1.5 pt-1.5 md:pt-0 ${
+                openSection === "solutions" ? "block" : "hidden md:block"
               }`}
             >
               {solutionLinks.map((item) => (
@@ -279,12 +283,12 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 4: Company / Navbar Tabs (Desktop: Open List | Mobile: Tap to Expand) */}
-          <div className="border-t border-white/15 pt-3 lg:border-t-0 lg:pt-0">
+          {/* Column 4: Company / Navbar Tabs (Tablet/Desktop: Open List | Mobile: Tap to Expand) */}
+          <div className="border-t border-white/15 pt-3 md:border-t-0 md:pt-0">
             <button
               type="button"
               onClick={() => toggleSection("company")}
-              className="w-full flex items-center justify-between text-left lg:hidden py-1"
+              className="w-full flex items-center justify-between text-left md:hidden py-1"
             >
               <h3 className="text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white">
                 Company
@@ -296,14 +300,14 @@ export default function Footer() {
               />
             </button>
 
-            <h3 className="hidden lg:block text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white mb-2.5">
+            <h3 className="hidden md:block text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white mb-2.5">
               Company
             </h3>
 
             {/* Exact Navbar Tabs sequence - Clickable smooth scroll */}
             <ul
-              className={`space-y-1.5 pt-1.5 lg:pt-0 ${
-                openSection === "company" ? "block" : "hidden lg:block"
+              className={`space-y-1.5 pt-1.5 md:pt-0 ${
+                openSection === "company" ? "block" : "hidden md:block"
               }`}
             >
               {navTabs.map((item) => (
@@ -322,7 +326,7 @@ export default function Footer() {
           </div>
 
           {/* Column 5: Stay Updated & Social */}
-          <div className="border-t border-white/15 pt-3 lg:border-t-0 lg:pt-0 space-y-2.5">
+          <div className="border-t border-white/15 pt-3 md:border-t-0 md:pt-0 md:col-span-2 lg:col-span-2 xl:col-span-1 space-y-2.5">
             <h3 className="text-xs sm:text-[13px] font-bold tracking-wider uppercase text-white">
               Stay Updated
             </h3>
@@ -404,7 +408,7 @@ export default function Footer() {
         {/* ===================================================================
             MIDDLE BAR: Divider & Centered Copyright
             =================================================================== */}
-        <div className="py-3.5 border-t border-white/20 flex items-center justify-center text-center text-xs text-white/90">
+        <div className="py-3.5 border-t border-white/20 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-center text-xs text-white/90">
           <div>
             &copy; 2026{" "}
             <a
@@ -416,6 +420,20 @@ export default function Footer() {
               Brandmingo Media Private Limited
             </a>
             . All rights reserved.
+          </div>
+          <span className="hidden sm:inline text-white/40">|</span>
+          <div className="flex items-center gap-3 text-[11.5px]">
+            <Link href="/html-sitemap" className="hover:underline font-semibold">
+              HTML Sitemap
+            </Link>
+            <span className="text-white/40">•</span>
+            <a href="/sitemap.xml" className="hover:underline font-semibold">
+              XML Sitemap
+            </a>
+            <span className="text-white/40">•</span>
+            <Link href="/lead-generation-services-near-me" className="hover:underline font-semibold">
+              Near Me
+            </Link>
           </div>
         </div>
 

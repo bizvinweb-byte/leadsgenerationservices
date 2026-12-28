@@ -180,10 +180,10 @@ export default function OurProcess() {
         </div>
 
         {/* ===================================================================
-            DESKTOP VIEW (1024px+): Exact 6 Equal Width & Equal Height Grid
-            CSS Grid guarantees mathematically 100% equal width and height!
+            DESKTOP VIEW (1280px+ / xl): Exact 6 Equal Width & Equal Height Grid
+            Prevents cramped cards on 1024px–1279px laptops!
             =================================================================== */}
-        <div className="hidden lg:grid grid-cols-6 gap-3.5 xl:gap-4 relative w-full items-stretch">
+        <div className="hidden xl:grid grid-cols-6 gap-4 relative w-full items-stretch">
           {steps.map((step, index) => {
             const Icon = step.icon;
             const isLast = index === steps.length - 1;
@@ -191,19 +191,19 @@ export default function OurProcess() {
             return (
               <div key={step.id} className="relative flex flex-col h-full">
                 {/* Step Card (100% Equal Height & Width) */}
-                <div className="group relative flex flex-col items-center text-center justify-between w-full h-full min-h-[300px] xl:min-h-[320px] bg-white rounded-2xl xl:rounded-3xl border border-slate-200/80 p-4 xl:p-5 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_14px_30px_rgba(251,128,2,0.12)] hover:border-[#fb8002]/45 hover:-translate-y-1.5 transition-all duration-300">
+                <div className="group relative flex flex-col items-center text-center justify-between w-full h-full min-h-[320px] bg-white rounded-3xl border border-slate-200/80 p-4.5 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_14px_30px_rgba(251,128,2,0.12)] hover:border-[#fb8002]/45 hover:-translate-y-1.5 transition-all duration-300">
                   {/* Top: Pill Badge */}
                   <div className="px-3 py-0.5 rounded-full border border-[#ffeedd] bg-[#fff5ec] text-[#fb8002] text-xs font-bold tracking-wide mb-3 shadow-2xs">
                     {step.number}
                   </div>
 
                   {/* Icon Circle */}
-                  <div className="w-14 h-14 xl:w-16 xl:h-16 rounded-full bg-[#fff5ec] border border-[#ffeedd] flex items-center justify-center text-[#fb8002] mb-3 group-hover:scale-110 group-hover:bg-[#ffeedd] transition-all duration-300 shadow-2xs">
-                    <Icon className="w-6.5 h-6.5 xl:w-7 xl:h-7 stroke-[1.85]" />
+                  <div className="w-15 h-15 rounded-full bg-[#fff5ec] border border-[#ffeedd] flex items-center justify-center text-[#fb8002] mb-3 group-hover:scale-110 group-hover:bg-[#ffeedd] transition-all duration-300 shadow-2xs">
+                    <Icon className="w-7 h-7 stroke-[1.85]" />
                   </div>
 
                   {/* Title (Consistent fixed vertical allocation) */}
-                  <h3 className="text-sm xl:text-[15.5px] font-bold text-[#0b0f19] tracking-tight leading-snug mb-2 min-h-[44px] flex items-center justify-center text-center">
+                  <h3 className="text-[15px] font-bold text-[#0b0f19] tracking-tight leading-snug mb-2 min-h-[44px] flex items-center justify-center text-center">
                     {step.title}
                   </h3>
 
@@ -212,21 +212,21 @@ export default function OurProcess() {
                     {step.description}
                   </p>
 
-                  {/* Bottom Deliverable Micro-Tag (Adds Domain Authority & Depth) */}
+                  {/* Bottom Deliverable Micro-Tag */}
                   <div className="mt-3 w-full pt-2.5 border-t border-slate-100/90">
-                    <span className="text-[10px] xl:text-[11px] font-semibold text-[#fb8002] bg-[#fff8f2] px-2 py-0.5 rounded-md inline-block max-w-full truncate">
+                    <span className="text-[10.5px] font-semibold text-[#fb8002] bg-[#fff8f2] px-2 py-0.5 rounded-md inline-block max-w-full truncate">
                       {step.deliverable}
                     </span>
                   </div>
                 </div>
 
-                {/* Floating Connector Arrow (Positioned exactly on the right edge between cards) */}
+                {/* Floating Connector Arrow */}
                 {!isLast && (
                   <div
-                    className="absolute top-1/2 -right-3 xl:-right-3.5 -translate-y-1/2 w-6 h-6 xl:w-7 xl:h-7 rounded-full bg-white border border-slate-200 shadow-sm flex items-center justify-center text-[#fb8002] z-20 pointer-events-none"
+                    className="absolute top-1/2 -right-3.5 -translate-y-1/2 w-7 h-7 rounded-full bg-white border border-slate-200 shadow-sm flex items-center justify-center text-[#fb8002] z-20 pointer-events-none"
                     aria-hidden="true"
                   >
-                    <ArrowRight className="w-3 h-3 xl:w-3.5 xl:h-3.5 stroke-[2.25]" />
+                    <ArrowRight className="w-3.5 h-3.5 stroke-[2.25]" />
                   </div>
                 )}
               </div>
@@ -235,9 +235,9 @@ export default function OurProcess() {
         </div>
 
         {/* ===================================================================
-            TABLET VIEW (640px - 1023px): 3x2 Equal Grid with Connected Arrows
+            TABLET & COMPACT LAPTOP VIEW (640px - 1279px): 3x2 Equal Grid
             =================================================================== */}
-        <div className="hidden sm:grid lg:hidden grid-cols-3 gap-4 relative">
+        <div className="hidden sm:grid xl:hidden grid-cols-3 gap-4 lg:gap-5 relative">
           {steps.map((step, index) => {
             const Icon = step.icon;
             const showArrow = index % 3 !== 2 && index !== steps.length - 1;

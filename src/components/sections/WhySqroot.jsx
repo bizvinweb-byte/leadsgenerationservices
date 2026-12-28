@@ -64,16 +64,16 @@ export default function WhySqroot() {
             </div>
 
             {/* Main Headline with Hand-Drawn Curve Underline */}
-            <h2 className="text-3xl sm:text-4xl lg:text-[42px] xl:text-[44px] font-bold text-[#0b0f19] tracking-tight leading-[1.2]">
+            <h2 className="text-[26px] sm:text-4xl lg:text-[38px] xl:text-[42px] font-bold text-[#0b0f19] tracking-tight leading-[1.2] text-balance">
               Why Choose Brandmingo
               <br className="hidden sm:block" />
               {" "}for{" "}
               <span className="text-[#fb8002]">
-                <span className="relative inline-block whitespace-nowrap">
+                <span className="relative inline-block">
                   Lead Generation Services in Noida?
                   {/* Hand-drawn double-stroke curve underline */}
                   <svg
-                    className="absolute -bottom-2 sm:-bottom-2.5 left-0 w-full h-3 sm:h-3.5 text-[#fb8002] overflow-visible pointer-events-none"
+                    className="absolute -bottom-1.5 sm:-bottom-2.5 left-0 w-full h-2.5 sm:h-3.5 text-[#fb8002] overflow-visible pointer-events-none"
                     viewBox="0 0 260 14"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
@@ -146,7 +146,7 @@ export default function WhySqroot() {
               <button
                 type="button"
                 onClick={() => openModal("Why Brandmingo Section")}
-                className="inline-flex items-center justify-center gap-3 px-8 py-3.5 rounded-full bg-gradient-to-r from-[#fb8002] to-[#fa5500] hover:from-[#fa5500] hover:to-[#ea4e00] text-white font-bold text-sm tracking-wide shadow-lg shadow-orange-500/25 hover:shadow-xl hover:shadow-orange-500/35 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 group cursor-pointer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 sm:px-8 py-3.5 rounded-full bg-gradient-to-r from-[#fb8002] to-[#fa5500] hover:from-[#fa5500] hover:to-[#ea4e00] text-white font-bold text-xs sm:text-sm tracking-wide shadow-lg shadow-orange-500/25 hover:shadow-xl hover:shadow-orange-500/35 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300 group cursor-pointer"
               >
                 <span>BOOK A STRATEGY CALL</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200" />

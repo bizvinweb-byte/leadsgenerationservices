@@ -124,20 +124,20 @@ export default function ClientReviews() {
     },
   ];
 
-  const updateScrollState = () => {
-    if (!scrollRef.current) return;
-    const { scrollLeft, scrollWidth, clientWidth } = scrollRef.current;
-    setCanScrollLeft(scrollLeft > 10);
-    setCanScrollRight(scrollLeft < scrollWidth - clientWidth - 10);
-
-    const cardWidth = 340;
-    const newIdx = Math.round(scrollLeft / cardWidth);
-    setActiveIndex(Math.min(reviews.length - 1, Math.max(0, newIdx)));
-  };
+  const reviewCount = reviews.length;
 
   useEffect(() => {
     const el = scrollRef.current;
     if (!el) return;
+    const updateScrollState = () => {
+      const { scrollLeft, scrollWidth, clientWidth } = el;
+      setCanScrollLeft(scrollLeft > 10);
+      setCanScrollRight(scrollLeft < scrollWidth - clientWidth - 10);
+
+      const cardWidth = 340;
+      const newIdx = Math.round(scrollLeft / cardWidth);
+      setActiveIndex(Math.min(reviewCount - 1, Math.max(0, newIdx)));
+    };
     updateScrollState();
     el.addEventListener("scroll", updateScrollState, { passive: true });
     window.addEventListener("resize", updateScrollState);
@@ -145,7 +145,7 @@ export default function ClientReviews() {
       el.removeEventListener("scroll", updateScrollState);
       window.removeEventListener("resize", updateScrollState);
     };
-  }, []);
+  }, [reviewCount]);
 
   const scroll = (direction) => {
     if (!scrollRef.current) return;
@@ -153,22 +153,11 @@ export default function ClientReviews() {
     scrollRef.current.scrollBy({ left: scrollAmount, behavior: "smooth" });
   };
 
-  // Structured Schema.org aligned with real Google Business Profile (5.0 / 36 reviews)
+  // Structured Schema.org referencing the unified service node cleanly (no conflicting duplicate properties)
   const reviewSchema = {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "@id": "https://leadsgenerationservices.in/#service",
-    name: "Brandmingo Media Private Limited",
-    url: "https://leadsgenerationservices.in",
-    description:
-      "Top-rated lead generation & performance marketing agency in Noida Sector 62 (ITHUM Tower), delivering OTP-verified B2B, SaaS & real estate leads.",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "5.0",
-      bestRating: "5",
-      ratingCount: "36",
-      reviewCount: "36",
-    },
     review: reviews.map((r) => ({
       "@type": "Review",
       author: {
@@ -290,7 +279,7 @@ export default function ClientReviews() {
             {reviews.map((rev) => (
               <div
                 key={rev.id}
-                className="w-[82vw] sm:w-[320px] md:w-[330px] lg:w-[350px] shrink-0 snap-start bg-white rounded-2xl sm:rounded-3xl border border-slate-200/80 p-5 sm:p-6 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_12px_28px_rgba(251,128,2,0.1)] hover:border-[#fb8002]/40 transition-all duration-300 flex flex-col justify-between min-h-[235px] sm:min-h-[250px]"
+                className="w-[84vw] max-w-[340px] sm:w-[320px] md:w-[330px] lg:w-[350px] shrink-0 snap-start bg-white rounded-2xl sm:rounded-3xl border border-slate-200/80 p-5 sm:p-6 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_12px_28px_rgba(251,128,2,0.1)] hover:border-[#fb8002]/40 transition-all duration-300 flex flex-col justify-between min-h-[235px] sm:min-h-[250px]"
               >
                 {/* Top: 5 Stars + Google Verified Badge */}
                 <div className="flex items-center justify-between gap-2 mb-3">
@@ -353,17 +342,17 @@ export default function ClientReviews() {
           </div>
 
           {/* Mobile Bottom Thumb Navigation */}
-          <div className="md:hidden mt-5 flex items-center justify-between px-2">
+          <div className="md:hidden mt-5 flex items-center justify-between gap-2 px-1">
             {/* Step Counter */}
-            <span className="text-xs font-semibold text-slate-500">
+            <span className="text-xs font-semibold text-slate-500 shrink-0 whitespace-nowrap">
               <span className="text-[#fb8002] font-bold">
-                Review {activeIndex + 1 < 10 ? `0${activeIndex + 1}` : activeIndex + 1}
+                {activeIndex + 1 < 10 ? `0${activeIndex + 1}` : activeIndex + 1}
               </span>{" "}
               / {reviews.length < 10 ? `0${reviews.length}` : reviews.length}
             </span>
 
             {/* Indicator Dots */}
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-1 min-w-0 justify-center">
               {reviews.map((_, i) => (
                 <button
                   key={i}
@@ -379,7 +368,7 @@ export default function ClientReviews() {
                   aria-label={`Go to review ${i + 1}`}
                   className={`h-1.5 rounded-full transition-all duration-300 ${
                     activeIndex === i
-                      ? "w-5 bg-[#fb8002]"
+                      ? "w-4 bg-[#fb8002]"
                       : "w-1.5 bg-slate-200"
                   }`}
                 />
@@ -387,7 +376,7 @@ export default function ClientReviews() {
             </div>
 
             {/* Circular Arrows */}
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-1.5 shrink-0">
               <button
                 type="button"
                 onClick={() => scroll("left")}

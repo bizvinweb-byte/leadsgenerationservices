@@ -126,8 +126,24 @@ export default function LocationsHubPage() {
                   <span className="text-[#fb8002]">By Local Area</span>
                 </h1>
                 <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-                  Headquartered in Noida Sector 62, Brandmingo delivers hyper-local, OTP-verified B2B, SaaS, Real Estate, Education, and Healthcare leads across every major Noida commercial corridor, Greater Noida, Delhi NCR, and pan-India metros.
+                  Headquartered in Noida Sector 62, Brandmingo (
+                  <a
+                    href="https://brandmingo.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-[#fb8002] hover:underline"
+                  >
+                    brandmingo.com
+                  </a>
+                  ) delivers hyper-local, OTP-verified B2B, SaaS, Real Estate, Education, and Healthcare leads across every major Noida sector, Greater Noida, Delhi NCR, and pan-India metros.
                 </p>
+                <Link
+                  href="/lead-generation-services-near-me"
+                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#fb8002] hover:underline"
+                >
+                  <span>Looking for Lead Generation Services Near Me? See Travel Times &amp; HQ Details</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
               </div>
             </div>
           </section>

@@ -268,7 +268,7 @@ export default async function ServiceDetailPage({ params }) {
                   <Link
                     key={other.slug}
                     href={`/services/${other.slug}`}
-                    className="flex items-center justify-between p-4 rounded-xl bg-white border border-slate-200/80 hover:border-[#fb8002] text-sm font-bold text-slate-800 hover:text-[#fb8002] transition-colors"
+                    className="flex items-center justify-between gap-2 p-4 rounded-xl bg-white border border-slate-200/80 hover:border-[#fb8002] text-sm font-bold text-slate-800 hover:text-[#fb8002] transition-colors"
                   >
                     <span>{other.h1}</span>
                     <ArrowRight className="w-4 h-4 shrink-0" />

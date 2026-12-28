@@ -197,12 +197,12 @@ export default function CaseStudy() {
                     className="rounded-2xl bg-white border border-slate-200/80 shadow-[0_4px_20px_rgba(15,23,42,0.04)] hover:shadow-lg hover:border-[#fb8002]/45 transition-all duration-300 p-4 sm:p-5 flex items-center justify-between gap-4 group"
                   >
                     {/* Left: Icon & Metric Text */}
-                    <div className="flex items-center gap-3.5 sm:gap-4">
-                      <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-orange-50 border border-orange-100/70 text-[#fb8002] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-200">
+                    <div className="flex items-center gap-3 sm:gap-4 min-w-0">
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-orange-50 border border-orange-100/70 text-[#fb8002] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform duration-200">
                         <IconComponent className="w-5 h-5 sm:w-6 sm:h-6" />
                       </div>
-                      <div>
-                        <p className="text-2xl sm:text-3xl font-extrabold text-[#fb8002] tracking-tight leading-none">
+                      <div className="min-w-0">
+                        <p className="text-xl sm:text-3xl font-extrabold text-[#fb8002] tracking-tight leading-none">
                           {item.value}
                         </p>
                         <p className="text-xs sm:text-sm font-semibold text-slate-700 mt-1">
@@ -212,7 +212,7 @@ export default function CaseStudy() {
                     </div>
 
                     {/* Right: Rising Trend Graphic matching Reference Screenshot */}
-                    <div className="flex items-end gap-1 sm:gap-1.5 h-10 shrink-0 relative pr-2 select-none pointer-events-none">
+                    <div className="flex items-end gap-1 sm:gap-1.5 h-10 shrink-0 relative pr-2 select-none pointer-events-none scale-90 sm:scale-100 origin-right">
                       <div className="w-1.5 h-3 rounded-full bg-orange-100" />
                       <div className="w-1.5 h-4.5 rounded-full bg-orange-200" />
                       <div className="w-1.5 h-6 rounded-full bg-orange-300" />
@@ -261,12 +261,12 @@ export default function CaseStudy() {
         >
           <div
             ref={logoStripRef}
-            className="flex items-center overflow-x-auto no-scrollbar scroll-smooth py-1"
+            className="flex items-center overflow-x-auto no-scrollbar scroll-smooth snap-x snap-mandatory py-1"
           >
             {clientLogos.map((client, i) => (
               <div
                 key={i}
-                className="w-1/3 min-w-[33.333%] sm:w-1/4 sm:min-w-[25%] lg:w-[12.5%] lg:min-w-[12.5%] flex items-center justify-center px-2 sm:px-4 lg:px-5 border-r border-slate-200/80 last:border-r-0 shrink-0 select-none group"
+                className="w-1/3 min-w-[33.333%] sm:w-1/4 sm:min-w-[25%] lg:w-[12.5%] lg:min-w-[12.5%] snap-start flex items-center justify-center px-2 sm:px-4 lg:px-5 border-r border-slate-200/80 last:border-r-0 shrink-0 select-none group"
               >
                 <div className="relative h-10 sm:h-12 lg:h-14 w-full max-w-[95px] sm:max-w-[125px] lg:max-w-[135px] flex items-center justify-center">
                   <Image

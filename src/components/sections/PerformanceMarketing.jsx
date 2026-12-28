@@ -177,6 +177,10 @@ export default function PerformanceMarketing() {
     },
   ];
 
+  const allGoals = [...row1Goals, ...row2Goals];
+  const activeGoal = allGoals.find((g) => g.id === activeGoalId) || row1Goals[1];
+  const ActiveGoalIcon = activeGoal.icon;
+
   // Optional subtle auto-scroll on mobile to show more pills smoothly
   useEffect(() => {
     if (isHovered) return;
@@ -326,12 +330,12 @@ export default function PerformanceMarketing() {
           </div>
 
           {/* Mobile Swipe Navigation Controls (Bottom Bar for easy thumb tapping) */}
-          <div className="flex sm:hidden items-center justify-between px-2 pt-2">
+          <div className="flex sm:hidden items-center justify-between px-1 pt-2 gap-2">
             <span className="text-[11px] text-slate-400 font-medium flex items-center gap-1.5">
-              <Sparkles className="w-3 h-3 text-[#fb8002]" />
+              <Sparkles className="w-3 h-3 text-[#fb8002] shrink-0" />
               Swipe or tap arrows to explore 14+ goals
             </span>
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-1.5 shrink-0">
               <button
                 type="button"
                 onClick={() => scroll("left")}
@@ -348,6 +352,48 @@ export default function PerformanceMarketing() {
               >
                 <ChevronRight className="w-3.5 h-3.5" />
               </button>
+            </div>
+          </div>
+
+          {/* Interactive Selected Goal Spotlight Card */}
+          <div className="mt-5 sm:mt-6 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-[#fffaf5] via-white to-orange-50/40 border border-orange-200/70 shadow-[0_8px_28px_-12px_rgba(251,128,2,0.16)] p-4 sm:p-6 transition-all duration-300">
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 lg:gap-6">
+              <div className="flex items-start gap-3.5 min-w-0">
+                <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#fff5ec] border border-[#ffeedd] text-[#fb8002] flex items-center justify-center shrink-0 mt-0.5">
+                  <ActiveGoalIcon className="w-5 h-5" />
+                </div>
+                <div className="space-y-1 min-w-0 text-left">
+                  <span className="inline-block text-[10.5px] font-bold uppercase tracking-wider text-[#fb8002]">
+                    {activeGoal.title}
+                  </span>
+                  <h3 className="text-base sm:text-lg font-bold text-[#0b0f19] tracking-tight leading-snug">
+                    {activeGoal.headline}
+                  </h3>
+                  <p className="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed max-w-2xl">
+                    {activeGoal.description}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3 shrink-0">
+                <div className="flex flex-wrap lg:justify-end gap-1.5">
+                  {activeGoal.metrics.map((metric) => (
+                    <span
+                      key={metric}
+                      className="inline-flex items-center px-2.5 py-1 rounded-full bg-white border border-orange-200/80 text-[11px] font-semibold text-slate-700 shadow-2xs"
+                    >
+                      {metric}
+                    </span>
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  onClick={scrollToForm}
+                  className="px-5 py-2.5 rounded-full bg-gradient-to-r from-[#fb8002] to-[#fa5500] hover:from-[#fa5500] hover:to-[#ea4e00] text-white text-xs font-bold tracking-wide shadow-sm hover:shadow-md active:scale-95 transition-all whitespace-nowrap cursor-pointer"
+                >
+                  Get Custom Plan &rarr;
+                </button>
+              </div>
             </div>
           </div>
         </div>

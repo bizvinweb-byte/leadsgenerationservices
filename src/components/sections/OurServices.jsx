@@ -105,7 +105,7 @@ export default function OurServices() {
                     {service.id}
                   </div>
 
-                  <h3 className="text-2xl sm:text-[26px] font-bold text-[#0b0f19] tracking-tight pt-0.5">
+                  <h3 className="text-xl sm:text-2xl lg:text-[26px] font-bold text-[#0b0f19] tracking-tight pt-0.5 leading-snug">
                     {service.title}
                   </h3>
 
@@ -120,10 +120,10 @@ export default function OurServices() {
                     {service.checklistHeading}
                   </h4>
 
-                  <div className="space-y-2 sm:space-y-2.5">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-x-4 gap-y-2.5">
                     {service.items.map((item, idx) => (
-                      <div key={idx} className="flex items-start gap-2.5 sm:gap-3">
-                        <CheckCircle2 className="w-4.5 h-4.5 text-[#fb8002] shrink-0 mt-0.5" />
+                      <div key={idx} className="flex items-start gap-2.5">
+                        <CheckCircle2 className="w-4 h-4 text-[#fb8002] shrink-0 mt-0.5" />
                         <span className="text-xs sm:text-[13px] font-medium text-slate-800 leading-snug">
                           {item}
                         </span>
